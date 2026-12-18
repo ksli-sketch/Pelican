@@ -12,7 +12,6 @@
     <string name="updating">Yangilanish</string>
     <string name="update_ytdl">yt-dl yangi versiyasiga yangilash</string>
     <string name="about">Haqida (maʼlumot, info)</string>
-    <string name="source_code">Manba kodi</string>
     <string name="search_hint">Qidirish yoki link joylash</string>
     <string name="failed_download">Fayl topilmadi</string>
     <string name="download_notification_channel_name">Yuklangan fayllar</string>

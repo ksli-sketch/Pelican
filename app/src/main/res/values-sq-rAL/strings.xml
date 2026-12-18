@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">Nëse ke probleme me shkarkimin</string>
     <string name="update_ytdl">Instalo versionin e ri të yt-dlp</string>
     <string name="about">Rreth</string>
-    <string name="source_code">Kodi</string>
     <string name="search_hint">Kërko ose Vendos URL</string>
     <string name="failed_download">Dështim në shkarkim</string>
     <string name="download_notification_channel_name">Shkarkimet e Skedarëve</string>
@@ -157,8 +156,6 @@
     <string name="clear_errored">Fshi Me Probleme</string>
     <string name="split_by_chapters">Ngaj sipas Kapitujve</string>
     <string name="items_imported">Elementë të importuar</string>
-    <string name="help_translate">Ndihmo në përkthim</string>
-    <string name="help_translate_summary">Përkthe këtë aplikacion në gjuhën tuaj duke përdorur Weblate</string>
     <string name="restart">Rinis</string>
     <string name="file_size">Madhësia e skedarit</string>
     <string name="clear_temporary_files">Pastro skedarët e perkohshëm</string>
@@ -310,7 +307,6 @@
     <string name="license">Liçensa</string>
     <string name="download_already_exists_summary">Do sërisht ta shkarkosh\?</string>
     <string name="modify_download_card">Modifiko Kartën e Shkarkimit</string>
-    <string name="security">Siguria</string>
     <string name="export_file">Eksporto Skedarin</string>
     <string name="errored_downloads">Shkarkimet me Probleme</string>
     <string name="errored_download_notification_channel_description">Njoftim për shkarkimet me probleme</string>
@@ -318,7 +314,6 @@
     <string name="buffer_size_summary">Madhësia e bufferit të shkarkimit, p.sh 1024 ose 16k (fillimisht është 1024)</string>
     <string name="buffer_size">Madhësia e Bufferit</string>
     <string name="preferred_audio_language">Gjuha e Preferuar e Audios</string>
-    <string name="changelog">Ndryshimet</string>
     <string name="app">Aplikacioni</string>
     <string name="source">Burimi</string>
     <string name="cut_unavailable_please_update_item">Ju duhet të përditësoni të dhënat e artikullit që të përdorni prerjen</string>
@@ -562,7 +557,7 @@
         <item quantity="one">Cdo minutë</item>
         <item quantity="other">Every %d minuta</item>
     </plurals>
-    <string name="bgutils_info">Një ofrues i tokenit të provës së origjinës (POT) për yt-dlp.\nMe të aktivizuar, YTDLnis hap serverin HTTP që gjeneron POT dhe instalon plugin-in përkatës që përdor yt-dlp.</string>
+    <string name="bgutils_info">Një ofrues i tokenit të provës së origjinës (POT) për yt-dlp.\nMe të aktivizuar, Pelican hap serverin HTTP që gjeneron POT dhe instalon plugin-in përkatës që përdor yt-dlp.</string>
     <string name="bgutils_pot_generation_script">Skript gjenerimi</string>
     <string name="bgutils_pot_generation_server">Server HTTP</string>
     <string name="bgutils_pot_generation_script_summary">Çdo thirrje yt-dlp krijon një proces të ri të js runtime për të ekzekutuar skriptin. Kjo metodë nuk rekomandohet për përdorim me njëkohësi të lartë.</string>
@@ -575,7 +570,7 @@
     <string name="notset">Nuk është vendosur</string>
     <string name="external">I jashtëm</string>
     <string name="exit">Dil</string>
-    <string name="packages_description">Paketat janë aplikacione ndihmëse që YTDLnis përdor për të ndihmuar me komandat yt-dlp. Disa prej tyre janë tashmë të paketuara, por ju mund të instaloni versione më të reja që janë publikuar pa pasur nevojë të përditësoni aplikacionin. APK-të e instaluara zëvendësojnë versionin e paketuar që përdor aplikacioni.</string>
+    <string name="packages_description">Paketat janë aplikacione ndihmëse që Pelican përdor për të ndihmuar me komandat yt-dlp. Disa prej tyre janë tashmë të paketuara, por ju mund të instaloni versione më të reja që janë publikuar pa pasur nevojë të përditësoni aplikacionin. APK-të e instaluara zëvendësojnë versionin e paketuar që përdor aplikacioni.</string>
     <plurals name="every_hours">
         <item quantity="one">Çdo orë</item>
         <item quantity="other">Çdo %d orë</item>
@@ -648,17 +643,14 @@
     <string name="download_anyway">Shkarko gjithsesi</string>
     <string name="write_ytdlp_terminal">Shkruaj yt-dlp në terminal automatikisht</string>
     <string name="clear">Pastro</string>
-    <string name="welcome_title">Mirë se vini në YTDLnis</string>
+    <string name="welcome_title">Mirë se vini në Pelican</string>
     <string name="welcome_subtitle">Shkarko video dhe audio duke përdorur yt-dlp. Le të sitemohemi në fillim.</string>
     <string name="welcome_get_started">Fillo</string>
     <string name="welcome_restore_backup">Rikthe të dhënat nga kopja rezervë</string>
     <string name="welcome_restore_failed">Nuk mund të rikthehen të dhënat nga kjo kopje</string>
     <string name="welcome_restoring">Duke rikthyer të dhënat…</string>
-    <string name="welcome_guide_title">Lexo udhëzuesin</string>
-    <string name="welcome_guide_summary">Udhëzuesi përfshin gjithçka rreth aplikacionit: shkarkimin, modelet e komandave dhe zgjidhjen e problemeve të zakonshme. Mund ta hapni atë në çdo kohë përmes faqes së internetit.</string>
-    <string name="welcome_open_guide">Hap udhëzuesin</string>
     <string name="welcome_permissions_title">Lejet</string>
-    <string name="welcome_permissions_summary">YTDLnis funksionon më së miri me këto. Mund t\'i ndryshoni më vonë te cilësimet.</string>
+    <string name="welcome_permissions_summary">Pelican funksionon më së miri me këto. Mund t\'i ndryshoni më vonë te cilësimet.</string>
     <string name="welcome_perm_storage">Aksesi i hapësirës së ruajtjes</string>
     <string name="welcome_perm_storage_summary">Nevojitet për të ruajtur shkarkimet tuaja në pajisje.</string>
     <string name="welcome_perm_notifications">Njoftimet</string>
@@ -671,7 +663,7 @@
     <string name="welcome_allowed">Lejuar</string>
     <string name="welcome_required">E detyrueshme</string>
     <string name="welcome_updates_title">Përditësimet</string>
-    <string name="welcome_updates_summary">Zgjidh si YTDLnis qëndron i përditësuar.</string>
+    <string name="welcome_updates_summary">Zgjidh si Pelican qëndron i përditësuar.</string>
     <string name="welcome_next">Tjetra</string>
     <string name="welcome_finish">Përfundo</string>
     <string name="lyrics">Teksti</string>
@@ -741,7 +733,7 @@
     <string name="installer_system_unavailable">Nuk është i disponueshëm në këtë version. Zgjidhni Shizuku-n ose një aplikacion instalues më poshtë</string>
     <string name="installer_shizuku_description">Instalohet në sfond përmes Shizuku-t</string>
     <string name="installer_shizuku_not_running">Shizuku nuk është duke funksionuar. Filloje fillimisht</string>
-    <string name="allow_install_unknown_apps">Lejoni YTDLnis të instalojë aplikacione, më pas provoni sërish</string>
+    <string name="allow_install_unknown_apps">Lejoni Pelican të instalojë aplikacione, më pas provoni sërish</string>
     <string name="install_cancelled">Instalimi u anulua</string>
     <string name="install_failed_code">Instalimi dështoi (kodi %1$s)</string>
     <string name="install_failed_incompatible">Instalimi dështoi: versioni i instaluar është nënshkruar me një çelës tjetër. Hiqeni atë fillimisht</string>

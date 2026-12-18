@@ -53,7 +53,6 @@
     <string name="clear_errored">स्पष्टं त्रुटिः अभवत्</string>
     <string name="split_by_chapters">अध्यायैः विभक्तः</string>
     <string name="items_imported">आयातितानि वस्तूनि</string>
-    <string name="help_translate">अनुवादे सहायतां कुर्वन्तु</string>
     <string name="select_all">सर्वं चयनं कुरु</string>
     <string name="new_cookie">नई कुकी</string>
     <string name="get_cookies">काकानि गृहीतुम्</string>
@@ -254,7 +253,6 @@
     <string name="format_filtering_hint">सर्वाणि वस्तूनि एकसमानप्रकाराणि भवितुम् अत्र विकल्पं उपयोगं कर्तुं आवश्यकानि।</string>
     <string name="restart">पुनः आरम्भ</string>
     <string name="download_rescheduled_to">डाउनलोडः पुनर्निर्धारितः:</string>
-    <string name="help_translate_summary">Weblate इत्यस्य उपयोगेन एतत् एप् स्वभाषायां अनुवादयन्तु</string>
     <string name="format_id">स्वरूप ज्ञान</string>
     <string name="codec">कोडेक्</string>
     <string name="Theme">विषयः</string>
@@ -271,7 +269,6 @@
     <string name="downloaded">"अवगतानम्: "</string>
     <string name="misc">विविधम्</string>
     <string name="saved">सङ्कलितम्</string>
-    <string name="changelog">परिवर्तनसूचि</string>
     <string name="source">स्रोतः</string>
     <string name="app">अनुप्रयोगः</string>
     <string name="data_fetching_extra_command">अतिरिक्त आदेशं दत्तांशं आनयति</string>
@@ -320,7 +317,6 @@
     <string name="remember_download_type">डाउनलोड प्रकारं स्मर</string>
     <string name="user_agent_header">उपयोजक-एजेन्ट् हेडर</string>
     <string name="length">लम्बता</string>
-    <string name="security">सुरक्षा</string>
     <string name="license">अनुमति</string>
     <string name="download_already_exists_summary">किम् त्वम् अद्यापि अप्टुं इच्छसि?</string>
     <string name="schedule">अनुक्रमणिका</string>
@@ -333,7 +329,6 @@
     <string name="updating">अद्यतनं</string>
     <string name="ytdl_update_hint">अवश्यमेव यदि तव डाउनलोडिंगगच्छसि समस्याः सन्ति</string>
     <string name="about">विषये</string>
-    <string name="source_code">स्रोतकोडः</string>
     <string name="search_hint">यूआरएलं शोधयेत वा समर्पयेत</string>
     <string name="download_notification_channel_name">कागदपतनानि</string>
     <string name="you_are_in_latest_version">नवीनतमसंस्करणं उपयोगः</string>

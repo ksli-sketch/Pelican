@@ -16,7 +16,6 @@
     <string name="update_ytdl">Actualitzeu yt-dlp a l\'última versió</string>
     <string name="about">Sobre</string>
     <string name="video_directory">Carpeta de vídeos</string>
-    <string name="source_code">Codi font</string>
     <string name="you_are_in_latest_version">Utilitzant la darrera versió</string>
     <string name="ytld_update_success">Nova versió de yt-dlp instal·lada</string>
     <string name="ytdl_already_updating">Instal·lant nova versió de yt-dlp</string>

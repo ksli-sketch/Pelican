@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">अपडेट्स डाउनलोड करताना उपयुक्त टिप्स</string>
     <string name="update_ytdl">yt-dl नवीन वर्जन अपडेट करा</string>
     <string name="about">आमच्याबद्दल</string>
-    <string name="source_code">स्रोत कोड</string>
     <string name="search_hint">URL शोधा किंवा टाका</string>
     <string name="failed_download">फाइल डाउनलोड करता आली नाही</string>
     <string name="download_notification_channel_name">फाइल डाउनलोड</string>

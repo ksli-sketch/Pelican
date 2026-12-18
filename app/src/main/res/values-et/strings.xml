@@ -14,7 +14,6 @@
     <string name="updating">Uuendamine</string>
     <string name="ytdl_update_hint">Kasulik nõuanne värskenduste allalaadimisel</string>
     <string name="update_ytdl">Uuenda yt-dlp uuele versioonile</string>
-    <string name="source_code">Lähtekood</string>
     <string name="search_hint">Otsi või sisesta URL</string>
     <string name="failed_download">Faili ei õnnestunud alla laadida</string>
     <string name="you_are_in_latest_version">Kasutab uusimat versiooni</string>
@@ -158,8 +157,6 @@
     <string name="clear_errored">Tühjendus ebaõnnestus</string>
     <string name="split_by_chapters">Poolita peatükkide põhjal</string>
     <string name="items_imported">Üksused imporditud</string>
-    <string name="help_translate">Aita tõlkida</string>
-    <string name="help_translate_summary">Tõlgi see rakendus enda keelde kasutades Weblate\'i</string>
     <string name="restart">Taaskäivita</string>
     <string name="download_rescheduled_to">Allalaadimine on ümber planeeritud:</string>
     <string name="file_size">Faili suurus</string>
@@ -328,7 +325,6 @@
     <string name="remember_download_type_summary">Vali praeguse üksuse puhul viimati avatud allalaadimistüüp</string>
     <string name="user_agent_header">User-Agent päis</string>
     <string name="length">Pikkus</string>
-    <string name="security">Turvalisus</string>
     <string name="license">Litsents</string>
     <string name="download_already_exists_summary">Kas te soovite ikka alla laadida?</string>
     <string name="schedule">Ajakava</string>
@@ -339,7 +335,6 @@
     <string name="buffer_size">Puhvri suurus</string>
     <string name="buffer_size_summary">Allalaadimispuhvri suurus, nt 1024 või 16K (vaikeväärtus on 1024)</string>
     <string name="preferred_audio_language">Eelistatud audio keel</string>
-    <string name="changelog">Muudatuste logi</string>
     <string name="source">Allikas</string>
     <string name="app">Rakendus</string>
     <string name="cut_unavailable_please_update_item">Lõikamise funktsiooni kasutamiseks peate uuendama üksuse andmeid</string>

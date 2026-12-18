@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">Talo waxtar leh inta la soo dejinayo cusbooneysiinta</string>
     <string name="update_ytdl">Cusboonaysii yt-dlp nooca cusub</string>
     <string name="about">Ku saabsan</string>
-    <string name="source_code">Isha Koodhka</string>
     <string name="search_hint">Raadi ama gali URL</string>
     <string name="failed_download">Lama soo dejin karo faylka</string>
     <string name="download_notification_channel_name">Faylka soo dejinta</string>

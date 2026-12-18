@@ -5,7 +5,6 @@
     <string name="remove_all">Удалить всё</string>
     <string name="music_directory">Папка для аудио</string>
     <string name="home">Главная</string>
-    <string name="source_code">Исходный код</string>
     <string name="search_hint">Введите запрос или вставьте URL</string>
     <string name="update_ytdl">Обновить yt-dlp</string>
     <string name="failed_download">Не удалось скачать файл</string>
@@ -143,7 +142,6 @@
     <string name="import_from_clipboard">Импорт из буфера обмена</string>
     <string name="command">Команда</string>
     <string name="date_added">Дата добавления</string>
-    <string name="help_translate">Помочь с переводом</string>
     <string name="template">Шаблон</string>
     <string name="logs">Журналы</string>
     <string name="command_templates">Шаблоны команд</string>
@@ -153,7 +151,6 @@
     <string name="items_imported">Импортированные элементы</string>
     <string name="log_downloads_summary">Создавать файл журнала для каждой загрузки</string>
     <string name="cancelled">Отменено</string>
-    <string name="help_translate_summary">Переведите это приложение на свой язык через Weblate</string>
     <string name="enable_mtime">Время последнего изменения</string>
     <string name="enable_mtime_summary">Устанавливать HTTP-заголовок Last-Modified как время последнего изменения загруженного файла</string>
     <string name="error_restarting_download">Ошибка при возобновлении загрузки</string>
@@ -307,7 +304,6 @@
     <string name="license">Лицензия</string>
     <string name="download_already_exists_summary">Всё равно загрузить?</string>
     <string name="modify_download_card">Настроить карточку загрузки</string>
-    <string name="security">Безопасность</string>
     <string name="remember_download_type">Запоминать тип загрузки</string>
     <string name="remember_download_type_summary">Выбирать последний открытый тип загрузки для текущего элемента</string>
     <string name="length">Длина</string>
@@ -318,7 +314,6 @@
     <string name="buffer_size_summary">Размер буфера загрузки, например, 1024 или 16К (по умолчанию 1024)</string>
     <string name="buffer_size">Размер буфера</string>
     <string name="preferred_audio_language">Предпочитаемый язык аудио</string>
-    <string name="changelog">Список изменений</string>
     <string name="app">Приложение</string>
     <string name="source">Источник</string>
     <string name="cut_unavailable_please_update_item">Обновите данные элемента, чтобы использовать функцию обрезки</string>
@@ -591,7 +586,7 @@
         <item quantity="many">Каждые %d минут</item>
         <item quantity="other">Каждые %d минуты</item>
     </plurals>
-    <string name="bgutils_info">Поставщик токенов подтверждения происхождения (POT) для yt-dlp.\nЕсли эта опция включена, YTDLnis запускает HTTP-сервер, который генерирует POT и устанавливает соответствующий плагин, использующий yt-dlp.</string>
+    <string name="bgutils_info">Поставщик токенов подтверждения происхождения (POT) для yt-dlp.\nЕсли эта опция включена, Pelican запускает HTTP-сервер, который генерирует POT и устанавливает соответствующий плагин, использующий yt-dlp.</string>
     <string name="bgutils_pot_generation_script">Скрипт генерации</string>
     <string name="bgutils_pot_generation_server">HTTP-сервер</string>
     <string name="bgutils_pot_generation_script_summary">Каждый вызов yt-dlp приводит к дополнительным затратам ресурсов при создании нового процесса среды выполнения JS для запуска скрипта. Этот метод не рекомендуется использовать при высоком уровне параллельности.</string>
@@ -604,7 +599,7 @@
     <string name="notset">Не указано</string>
     <string name="external">Внешний</string>
     <string name="exit">Выход</string>
-    <string name="packages_description">Пакеты — это вспомогательные приложения, которые YTDLnis использует для выполнения команд yt-dlp. Некоторые из них уже встроены в это приложение, но вы можете установить более новые версии без необходимости обновлять программу. Установленные APK заменяют встроенные версии, которые использует приложение</string>
+    <string name="packages_description">Пакеты — это вспомогательные приложения, которые Pelican использует для выполнения команд yt-dlp. Некоторые из них уже встроены в это приложение, но вы можете установить более новые версии без необходимости обновлять программу. Установленные APK заменяют встроенные версии, которые использует приложение</string>
     <string name="bgutils_pot_generation_script_info">Чтобы использовать POT-провайдер от BgUtils, приложению необходимо загрузить репозиторий Brainicism/bgutil-ytdlp-pot-provider с GitHub и начать установку. Это может занять некоторое время. Продолжить?</string>
     <string name="burn_subs">Записать субтитры</string>
     <string name="check_clipboard_home_summary">Автоматически обнаруживать URL в буфере обмена на главном экране</string>
@@ -662,17 +657,14 @@
     <string name="merge_cuts">Объединить вырезанные фрагменты в один файл</string>
     <string name="write_ytdlp_terminal">Добавлять «yt-dlp» при открытии терминала</string>
     <string name="clear">Очистить</string>
-    <string name="welcome_title">Добро пожаловать в YTDLnis</string>
+    <string name="welcome_title">Добро пожаловать в Pelican</string>
     <string name="welcome_subtitle">Скачивайте видео и аудио с помощью yt-dlp. Давайте сначала настроим несколько вещей.</string>
     <string name="welcome_get_started">Начнём</string>
     <string name="welcome_restore_backup">Восстановление из резервной копии</string>
     <string name="welcome_restore_failed">Не удалось восстановить эту резервную копию</string>
     <string name="welcome_restoring">Восстановление резервной копии…</string>
-    <string name="welcome_guide_title">Ознакомьтесь с руководством</string>
-    <string name="welcome_guide_summary">Руководство охватывает всё о программе, загрузке, шаблонах команд и решении типовых проблем. Вы можете в любое время открыть его на сайте.</string>
-    <string name="welcome_open_guide">Открыть руководство</string>
     <string name="welcome_permissions_title">Разрешения</string>
-    <string name="welcome_permissions_summary">YTDLnis лучше всего работает с этими параметрами. Их можно изменить позже в настройках.</string>
+    <string name="welcome_permissions_summary">Pelican лучше всего работает с этими параметрами. Их можно изменить позже в настройках.</string>
     <string name="welcome_perm_storage">Доступ к хранилищу</string>
     <string name="welcome_perm_storage_summary">Необходимо сохранить загруженные файлы на устройстве.</string>
     <string name="welcome_perm_notifications">Уведомления</string>
@@ -685,7 +677,7 @@
     <string name="welcome_allowed">Разрешено</string>
     <string name="welcome_required">Обязательно</string>
     <string name="welcome_updates_title">Обновления</string>
-    <string name="welcome_updates_summary">Выберите, как YTDLnis будет обновляться.</string>
+    <string name="welcome_updates_summary">Выберите, как Pelican будет обновляться.</string>
     <string name="welcome_next">Далее</string>
     <string name="welcome_finish">Завершить</string>
     <string name="lyrics">Текст песни</string>
@@ -767,7 +759,7 @@
     <string name="installer_system_unavailable">Отсутствует в данной сборке. Выберите Shizuku или одно из приложений-установщиков ниже</string>
     <string name="installer_shizuku_description">Устанавливается в фоновом режиме через Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku не запущен. Сначала запустите его</string>
-    <string name="allow_install_unknown_apps">Разрешите YTDLnis устанавливать приложения, а затем попробуйте ещё раз</string>
+    <string name="allow_install_unknown_apps">Разрешите Pelican устанавливать приложения, а затем попробуйте ещё раз</string>
     <string name="install_cancelled">Установка отменена</string>
     <string name="install_failed_code">Не удалось установить (код %1$s)</string>
     <string name="install_failed_incompatible">Не удалось установить: установленная версия подписана другим ключом. Сначала удалите её</string>

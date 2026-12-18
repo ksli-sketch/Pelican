@@ -25,7 +25,7 @@ if (isBeta) {
 }
 
 android {
-    namespace 'com.deniscerri.ytdl'
+    namespace 'com.akumaki.pelican'
     compileSdk = 36
 
     def propertiesFile = rootProject.file("keystore.properties")
@@ -41,17 +41,17 @@ android {
         }
     }
     defaultConfig {
-        applicationId "com.deniscerri.ytdl"
+        applicationId "com.akumaki.pelican"
         minSdk 24
         targetSdk 36
         versionCode versionMajor * 1000000 + versionMinor * 10000 + versionPatch * 100 + versionBuild
         versionName "${versionMajor}.${versionMinor}.${versionPatch}${versionExt}"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-        // GitHub API releases feed the app checks for its own updates, e.g.
-        // ./gradlew assembleGithubRelease -PappReleasesUrl=https://api.github.com/repos/OWNER/REPO/releases
+        // GitHub API releases feed (an https url) the app checks for its own updates, passed as
+        // ./gradlew assembleGithubRelease -PappReleasesUrl=<feed>
         // Left empty, app update checks and their settings are turned off.
         buildConfigField "String", "APP_RELEASES_URL", "\"${(project.findProperty("appReleasesUrl") ?: "").toString().trim()}\""
-        archivesBaseName = "YTDLnis-$versionName"
+        archivesBaseName = "Pelican-$versionName"
         vectorDrawables {
             useSupportLibrary true
         }
@@ -74,14 +74,14 @@ android {
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             debuggable false
-            signingConfig signingConfigs.debug
+            signingConfig = signingConfigs.debug
         }
 
         debug {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
             debuggable true
-            signingConfig signingConfigs.debug
+            signingConfig = signingConfigs.debug
         }
     }
 
@@ -111,9 +111,9 @@ android {
 
             def abi = output.getFilter(com.android.build.OutputFile.ABI) ?: "universal"
             if (variant.flavorName == "github") {
-                output.outputFileName = "YTDLnis-${versionName}-${abi}-${variant.buildType.name}-${variant.flavorName}.apk"
+                output.outputFileName = "Pelican-${versionName}-${abi}-${variant.buildType.name}-${variant.flavorName}.apk"
             } else {
-                output.outputFileName = "YTDLnis-${versionName}-${variant.flavorName}-${abi}-${variant.buildType.name}.apk"
+                output.outputFileName = "Pelican-${versionName}-${variant.flavorName}-${abi}-${variant.buildType.name}.apk"
             }
         }
     }

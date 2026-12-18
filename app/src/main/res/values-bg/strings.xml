@@ -20,7 +20,6 @@
     <string name="ytdl_update_hint">Полезен съвет при изтегляне на актуализации</string>
     <string name="update_ytdl">Обновяване на yt-dlp до нова версия</string>
     <string name="about">За</string>
-    <string name="source_code">Source Code</string>
     <string name="search_hint">Търсене или вмъкване на URL</string>
     <string name="failed_download">Няма възможност за изтегляне на файла</string>
     <string name="download_notification_channel_name">Изтегляне на файлове</string>
@@ -117,7 +116,6 @@
     <string name="selected">Избран</string>
     <string name="all_items_selected">Всички избрани елементи</string>
     <string name="access_all_directories">Разрешение за достъп до всички директории</string>
-    <string name="help_translate">Помощ с превода</string>
     <string name="restart">Презареждане</string>
     <string name="download_rescheduled_to">Изтеглянето е отложено до:</string>
     <string name="cache_cleared">Временните файлове са изчистени</string>
@@ -185,7 +183,6 @@
     <string name="preferred_video_codec">Предпочитан видео кодек</string>
     <string name="loading">Зареждане</string>
     <string name="sponsorblock_api_url">Sponsorblock_АPI_URL</string>
-    <string name="security">Сигурност</string>
     <string name="license">Лиценз</string>
     <string name="schedule">График</string>
     <string name="ignore">Пропускане</string>
@@ -193,7 +190,6 @@
     <string name="export_file">Експортиране на файл</string>
     <string name="ytdl_source">Източник yt-dlp</string>
     <string name="preferred_audio_language">Предпочитан аудио език</string>
-    <string name="changelog">Дневник на промените</string>
     <string name="source">Източник</string>
     <string name="app">Приложение</string>
     <string name="all">Всичко</string>
@@ -354,7 +350,6 @@
     <string name="clear_errored">Изчистване на изтегляния с грешки</string>
     <string name="split_by_chapters">Разделени по глави</string>
     <string name="items_imported">Импортирани артикули</string>
-    <string name="help_translate_summary">Преведете това приложение на вашия език с помощта на Weblate</string>
     <string name="clear_temporary_files">Изчистване на временни файлове</string>
     <string name="file_size">Размер на файла</string>
     <string name="clear_temporary_files_summary">Изтриване на кеширани файлове, infojsons и други временни конфигурации</string>

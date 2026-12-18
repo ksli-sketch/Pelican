@@ -36,7 +36,7 @@ class DeArrowPP(PostProcessor):
         if info.get('extractor_key') != 'Youtube' or not info.get('id'):
             return [], info
         try:
-            req = Request(API_URL + urllib.parse.quote(info['id']), headers={'User-Agent': 'YTDLnis'})
+            req = Request(API_URL + urllib.parse.quote(info['id']), headers={'User-Agent': 'Pelican'})
             # yt-dlp's urlopen: uses its certifi bundle and proxy settings, bare urllib fails SSL on Android
             with self._downloader.urlopen(req) as res:
                 title = pick_title(json.loads(res.read().decode('utf-8')))

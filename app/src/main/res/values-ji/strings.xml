@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">נוצליכע טיפ בשעת\'ן דאונלאודן אפדעיטס</string>
     <string name="update_ytdl">אפדעיט yt-dlp צו דער נייער ווערסיע</string>
     <string name="about">וועגן דער אפליקאציע</string>
-    <string name="source_code">סורס קאד</string>
     <string name="search_hint">זוך אדער לייג אריין URL</string>
     <string name="failed_download">נישט געקענט דאונלאודן די פייל</string>
     <string name="download_notification_channel_name">פייל דאונלאודס</string>

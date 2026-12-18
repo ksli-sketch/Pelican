@@ -4,7 +4,6 @@
     <string name="home">Koti</string>
     <string name="ytdl_update_hint">Hyödyllinen vinkki ladattaessa päivityksiä</string>
     <string name="about">Tietoja</string>
-    <string name="source_code">Lähdekoodi</string>
     <string name="worst_quality">Huonoin laatu</string>
     <string name="best_quality">Paras laatu</string>
     <string name="search">Haku</string>
@@ -156,7 +155,6 @@
     <string name="sponsorblock_fillers">Täytesisältö</string>
     <string name="select_sponsorblock_filtering">Valitse SponsorBlock suodattimet</string>
     <string name="logs">Lokitiedot</string>
-    <string name="help_translate">Auta kääntämään</string>
     <string name="clear_temporary_files_summary">Poista välimuistitiedostot, infojson-tiedostot ja muut väliaikaiset asetukset</string>
     <string name="sponsorblock_reminders">Tilausmuistutukset</string>
     <string name="container">Kontti</string>
@@ -209,7 +207,6 @@
     <string name="clear_cancelled">Poista peruutetut</string>
     <string name="clear_errored">Poista virheelliset</string>
     <string name="items_imported">Kohteet tuotu</string>
-    <string name="help_translate_summary">Käännä tämä sovellus kielellesi Weblaten avulla</string>
     <string name="restart">Käynnistä uudelleen</string>
     <string name="download_rescheduled_to">Lataus uudelleen aikataulutettu:</string>
     <string name="file_size">Tiedostokoko</string>
@@ -312,7 +309,6 @@
     <string name="remember_download_type_summary">Valitse viimeksi avattu lataustyyppi nykyiselle kohteelle</string>
     <string name="user_agent_header">User-Agent-otsake</string>
     <string name="length">Pituus</string>
-    <string name="security">Turvallisuus</string>
     <string name="license">Lisenssi</string>
     <string name="download_already_exists_summary">Haluatko silti ladata?</string>
     <string name="schedule">Ajasta</string>
@@ -323,7 +319,6 @@
     <string name="buffer_size">Puskurin koko</string>
     <string name="buffer_size_summary">Latauspuskurin koko, esim. 1024 tai 16K (oletus 1024)</string>
     <string name="preferred_audio_language">Ensisijainen äänen kieli</string>
-    <string name="changelog">Muutosloki</string>
     <string name="source">Lähde</string>
     <string name="app">Sovellus</string>
     <string name="cut_unavailable_please_update_item">Sinun tulee päivittää kohteen tiedot voidaksesi käyttää leikkaustoimintoa</string>

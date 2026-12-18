@@ -50,7 +50,6 @@
     <string name="ytdl_update_hint">ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਕਰਦੇ ਸਮੇਂ ਉਪਯੋਗੀ ਸੁਝਾਅ</string>
     <string name="about">ਐਪ ਦੇ ਬਾਰੇ</string>
     <string name="update_ytdl">yt-dlp ਨੂੰ ਨਵੇਂ ਸੰਸਕਰਣ \'ਤੇ ਅੱਪਡੇਟ ਕਰੋ</string>
-    <string name="source_code">ਸ੍ਰੋਤ ਕੋਡ</string>
     <string name="search_hint">URL ਖੋਜੋ ਜਾਂ ਸੰਮਿਲਿਤ ਕਰੋ</string>
     <string name="failed_download">ਫ਼ਾਈਲ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ</string>
     <string name="download_notification_channel_name">ਫ਼ਾਈਲ ਡਾਊਨਲੋਡਸ</string>
@@ -142,7 +141,6 @@
     <string name="clear_errored">ਨੁਕਸਦਾਰ ਹਟਾਓ</string>
     <string name="split_by_chapters">ਚੈਪਟਰਾਂ ਦੁਆਰਾ ਵੰਡੋ</string>
     <string name="items_imported">ਇੰਪੋਰਟ ਕੀਤੀਆਂ ਆਈਟਮਾਂ</string>
-    <string name="help_translate">ਅਨੁਵਾਦ ਵਿੱਚ ਮਦਦ ਕਰੋ</string>
     <string name="restart">ਰੀਸਟਾਰਟ ਕਰੋ</string>
     <string name="download_rescheduled_to">ਡਾਉਨਲੋਡ ਨੂੰ ਇਸ \'ਤੇ ਮੁੜ ਨਿਯਤ ਕੀਤਾ ਗਿਆ:</string>
     <string name="file_size">ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ</string>
@@ -249,7 +247,6 @@
     <string name="shortcuts_desc">ਟੈਂਪਲੇਟ ਬਣਾਉਣ ਲਈ ਆਮ ਤੌਰ \'ਤੇ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਕਮਾਂਡਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
     <string name="update_template">ਟੈਂਪਲੇਟ ਅੱਪਡੇਟ ਕਰੋ</string>
     <string name="access_all_directories_summary">ਐਪ ਨੂੰ ਡਾਇਰੈਕਟਰੀਆਂ \'ਤੇ ਡਾਊਨਲੋਡ ਕਰਨ ਦਿਓ ਜੋ ਡਿਫ਼ਾਲਟ ਤੌਰ \'ਤੇ ਪ੍ਰਤਿਬੰਧਿਤ ਹਨ</string>
-    <string name="help_translate_summary">Weblate ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਇਸ ਐਪ ਦਾ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਅਨੁਵਾਦ ਕਰੋ</string>
     <string name="green">ਹਰਾ</string>
     <string name="clear_temporary_files_summary">ਕੈਸ਼ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ, ਇਨਫੋਜੇਸਨ ਅਤੇ ਹੋਰ ਅਸਥਾਈ ਸੰਰਚਨਾਵਾਂ ਨੂੰ ਮਿਟਾਓ</string>
     <string name="confirm_terminate">ਸਾਰੇ ਡਾਊਨਲੋਡਾਂ ਨੂੰ ਰੋਕਦਾ ਹੈ ਅਤੇ ਐਪ ਨੂੰ ਜ਼ਬਰੀ ਬੰਦ ਕਰ ਦਿੰਦਾ ਹੈ</string>
@@ -310,7 +307,6 @@
     <string name="license">ਲਾਈਸੈਂਸ</string>
     <string name="download_already_exists_summary">ਕੀ ਤੁਸੀਂ ਅਜੇ ਵੀ ਡਾਊਨਲੋਡ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ\?</string>
     <string name="modify_download_card">ਡਾਊਨਲੋਡ ਕਾਰਡ ਨੂੰ ਸੋਧੋ</string>
-    <string name="security">ਸੁਰੱਖਿਆ</string>
     <string name="length">ਲੰਬਾਈ</string>
     <string name="export_file">ਫ਼ਾਈਲ ਐਕਸਪੋਰਟ ਕਰੋ</string>
     <string name="errored_downloads">ਨੁਕਸ ਵਾਲੇ ਡਾਊਨਲੋਡ</string>
@@ -319,7 +315,6 @@
     <string name="buffer_size_summary">ਡਾਊਨਲੋਡ ਬਫ਼ਰ ਦਾ ਆਕਾਰ, ਉਦਾਹਰਨ ਲਈ 1024 ਜਾਂ 16K (ਡਿਫ਼ਾਲਟ 1024 ਹੈ)</string>
     <string name="ytdl_source">yt-dlp ਸਰੋਤ</string>
     <string name="buffer_size">ਬਫ਼ਰ ਦਾ ਆਕਾਰ</string>
-    <string name="changelog">ਚੇਂਜਲੌਗ</string>
     <string name="app">ਐਪ</string>
     <string name="source">ਸ੍ਰੋਤ</string>
     <string name="cut_unavailable_please_update_item">ਕੱਟ ਫੀਚਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੇ ਯੋਗ ਹੋਣ ਲਈ ਤੁਹਾਨੂੰ ਆਈਟਮ ਡੇਟਾ ਨੂੰ ਅਪਡੇਟ ਕਰਨ ਦੀ ਲੋੜ ਹੈ</string>

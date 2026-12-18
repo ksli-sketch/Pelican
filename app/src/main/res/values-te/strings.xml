@@ -17,7 +17,6 @@
     <string name="updating">అప్డేట్ అవుతోంది</string>
     <string name="video_directory">వీడియో ఫోల్డర్</string>
     <string name="ytdl_update_hint">మీకు డౌన్లోడ్ లో ఇబ్బంది ఉంటే ఉపయోగకరం</string>
-    <string name="source_code">సోర్స్ కోడ్</string>
     <string name="search_hint">వెతకండి లేదా URL ఇవ్వండి</string>
     <string name="failed_download">ఫైల్ డౌన్లోడ్ చేయటంలో సమస్య.</string>
     <string name="download_notification_channel_name">ఫైల్ డౌన్లోడ్స్</string>

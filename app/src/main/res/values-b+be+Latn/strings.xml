@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">karysnyja padkazki padčas pampoŭki</string>
     <string name="update_ytdl">adnavić Ytdlp da novaj versii</string>
     <string name="about">ab prahramie</string>
-    <string name="source_code">kod krynicy</string>
     <string name="search_hint">pošuk abo ŭstaŭka URL</string>
     <string name="failed_download">nie atrymałasia spampavać</string>
     <string name="download_notification_channel_name">spampoŭki</string>

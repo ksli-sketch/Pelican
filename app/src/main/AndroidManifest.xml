@@ -27,7 +27,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <queries>
-        <!-- YTDLnis recognized packages -->
+        <!-- Pelican recognized packages -->
         <package android:name="com.deniscerri.ytdl.python" />
         <package android:name="com.deniscerri.ytdl.ffmpeg" />
         <package android:name="com.deniscerri.ytdl.nodejs" />
@@ -49,7 +49,7 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:enableOnBackInvokedCallback="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="YTDLnis"
+        android:label="Pelican"
         android:requestLegacyExternalStorage="true"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
@@ -357,7 +357,7 @@
             android:exported="true"
             android:parentActivityName=".MainActivity">
             <intent-filter>
-                <action android:name="ytdlnis.settings.SettingsActivity" />
+                <action android:name="pelican.settings.SettingsActivity" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -369,7 +369,7 @@
             android:windowSoftInputMode="adjustResize"
             android:parentActivityName=".MainActivity">
             <intent-filter>
-                <action android:name="ytdlnis.TerminalActivity" />
+                <action android:name="pelican.TerminalActivity" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

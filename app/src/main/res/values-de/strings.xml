@@ -10,7 +10,6 @@
     <string name="video_directory">Video-Ordner</string>
     <string name="updating">Aktualisieren</string>
     <string name="update_ytdl">yt-dlp auf neuste Version aktualisieren</string>
-    <string name="source_code">Quellcode</string>
     <string name="search_hint">URL suchen oder einfügen</string>
     <string name="download_notification_channel_description">Benachrichtigung über den Fortschritt des Herunterladens von Audio- und Videodateien</string>
     <string name="ytld_update_success">Neue Version von yt-dlp installiert</string>
@@ -153,8 +152,6 @@
     <string name="preferred_download_type_summary">Standard-Tab, auf dem die Download-Karte geöffnet wird</string>
     <string name="select">Auswählen</string>
     <string name="selected">Ausgewählt</string>
-    <string name="help_translate">Beim Übersetzen helfen</string>
-    <string name="help_translate_summary">Übersetze die App mit Weblate in Ihre Sprache</string>
     <string name="downloads_running_try_later">Der Download-Worker läuft. Später erneut versuchen</string>
     <string name="link_you_copied">Kopierter Link</string>
     <string name="restrict_filenames">Dateinamen einschränken</string>
@@ -312,7 +309,6 @@
     <string name="errored_download_notification_channel_description">Benachrichtigung für fehlgeschlagene Downloads</string>
     <string name="auto_update_ytdlp">yt-dlp automatisch Aktualisieren</string>
     <string name="loading">Lädt</string>
-    <string name="security">Sicherheit</string>
     <string name="buffer_size_summary">Größe des Downloadpuffers, z.B. 1024 oder 16K (Standard ist 1024)</string>
     <string name="ytdl_source">yt-dlp Quelle</string>
     <string name="remember_download_type">Download-Typ merken</string>
@@ -356,7 +352,6 @@
     <string name="get_new_uploads">Nur zukünftige Uploads erhalten (Ignoriert bestehende Elemente)</string>
     <string name="also_download_audio">Auch als Audio herunterladen</string>
     <string name="reset_processed_links">Bereits verarbeitete Links zurücksetzen</string>
-    <string name="changelog">Änderungskatalog</string>
     <string name="app">App</string>
     <string name="archive">Archiv herunterladen [Benutze yt-dlp\'s Download-Archiv anstatt der eingebauten funktionalität, um duplizierte Downloads zu vermeiden]</string>
     <string name="disabled">Deaktiviert</string>

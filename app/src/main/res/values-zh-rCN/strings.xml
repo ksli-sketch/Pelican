@@ -31,7 +31,6 @@
     <string name="worst_quality">最差质量</string>
     <string name="video_directory">视频文件夹</string>
     <string name="updating">更新</string>
-    <string name="source_code">源代码</string>
     <string name="remove_all">移除所有</string>
     <string name="concurrent_fragments">同时下载片段数</string>
     <string name="run_command">运行命令</string>
@@ -207,9 +206,7 @@
     <string name="split_by_chapters">按章节拆分</string>
     <string name="preferred_download_type">首选下载类型</string>
     <string name="items_imported">已导入项目</string>
-    <string name="help_translate_summary">使用 Weblate 将该应用翻译成您的语言</string>
     <string name="file_size">文件大小</string>
-    <string name="help_translate">帮助翻译</string>
     <string name="download_card_summary">下载前修改那个项目的设置，停用此选项会立即启动下载</string>
     <string name="clear_temporary_files_summary">删除缓存文件、infosjsons 和其他临时配置</string>
     <string name="cache_cleared">临时文件已清除</string>
@@ -309,7 +306,6 @@
     <string name="license">许可证</string>
     <string name="download_already_exists_summary">你仍要下载吗？</string>
     <string name="modify_download_card">修改下载卡片</string>
-    <string name="security">安全性</string>
     <string name="length">长度</string>
     <string name="export_file">导出文件</string>
     <string name="errored_downloads">下载出错</string>
@@ -318,7 +314,6 @@
     <string name="buffer_size_summary">下载缓冲的大小，如 1024 或 16K (默认为 1024）</string>
     <string name="buffer_size">缓冲大小</string>
     <string name="preferred_audio_language">首选音频语言</string>
-    <string name="changelog">更新日志</string>
     <string name="app">应用</string>
     <string name="source">源</string>
     <string name="cut_unavailable_please_update_item">你需要更新项目数据才能使用剪切功能</string>
@@ -573,7 +568,7 @@
     <plurals name="every_minutes">
         <item quantity="other">每 %d 分钟</item>
     </plurals>
-    <string name="bgutils_info">yt-dlp 的来源证明令牌 (POT) 提供方。\n启用后，YTDLnis 托管生成 POT 的 HTTP 服务器并安装 yt-dlp 使用的相关插件。</string>
+    <string name="bgutils_info">yt-dlp 的来源证明令牌 (POT) 提供方。\n启用后，Pelican 托管生成 POT 的 HTTP 服务器并安装 yt-dlp 使用的相关插件。</string>
     <string name="bgutils_pot_generation_script">生成脚本</string>
     <string name="bgutils_pot_generation_server">HTTP 服务器</string>
     <string name="bgutils_pot_generation_script_summary">每个 yt-dlp 调用都会造成导致新的 js 运行时进程来运行该脚本的开销。高并发使用不推荐此方法。</string>
@@ -586,7 +581,7 @@
     <string name="notset">未设置</string>
     <string name="external">外部</string>
     <string name="exit">退出</string>
-    <string name="packages_description">包是 YTDLins 用来帮助 yt-dlp 命令的助手程序。其中一些已捆绑在本应用中，但你可以无需更新本应用就安装已发布的更新版本。已安装的 apk 替换本应用所用的捆绑版本。</string>
+    <string name="packages_description">包是 Pelican 用来帮助 yt-dlp 命令的助手程序。其中一些已捆绑在本应用中，但你可以无需更新本应用就安装已发布的更新版本。已安装的 apk 替换本应用所用的捆绑版本。</string>
     <string name="bgutils_pot_generation_script_info">为了使用 BgUtils POT 提供方，本应用需从 github 下载 Brainicism/bgutil-ytdlp-pot-provider 代码库并发起安装。可能需要一会儿才能完成。要继续吗？</string>
     <string name="burn_subs">烧录字幕</string>
     <string name="check_clipboard_home_summary">在主屏幕自动检测剪贴板中的 URL</string>
@@ -641,17 +636,14 @@
     <string name="merge_cuts">将片段合并到一个文件</string>
     <string name="write_ytdlp_terminal">在终端中自动写 yt-dlp</string>
     <string name="clear">清除</string>
-    <string name="welcome_title">欢迎来到 YTDLnis</string>
+    <string name="welcome_title">欢迎来到 Pelican</string>
     <string name="welcome_subtitle">用 yt-dlp 下载视频和音频。让我们先进行一些设置。</string>
     <string name="welcome_get_started">开始</string>
     <string name="welcome_restore_backup">从备份文件恢复</string>
     <string name="welcome_restore_failed">无法恢复此备份文件</string>
     <string name="welcome_restoring">正在恢复备份…</string>
-    <string name="welcome_guide_title">阅读指南</string>
-    <string name="welcome_guide_summary">本指南涵盖了关于这个应用的一切内容，包括下载、命令模板和修复常见问题。你可以随时从网站打开它。</string>
-    <string name="welcome_open_guide">打开指南</string>
     <string name="welcome_permissions_title">权限</string>
-    <string name="welcome_permissions_summary">YTDLnis 在获得这些权限情况下运行得最好。你之后可以在设置中更改它们。</string>
+    <string name="welcome_permissions_summary">Pelican 在获得这些权限情况下运行得最好。你之后可以在设置中更改它们。</string>
     <string name="welcome_perm_storage">存储权限</string>
     <string name="welcome_perm_storage_summary">没有这个权限无法将下载保存到设备。</string>
     <string name="welcome_perm_notifications">通知</string>
@@ -664,7 +656,7 @@
     <string name="welcome_allowed">已允许</string>
     <string name="welcome_required">必需</string>
     <string name="welcome_updates_title">更新</string>
-    <string name="welcome_updates_summary">选择 YTDLnis 如何保持最新。</string>
+    <string name="welcome_updates_summary">选择 Pelican 如何保持最新。</string>
     <string name="welcome_next">下一步</string>
     <string name="welcome_finish">完成</string>
     <string name="lyrics">歌词</string>
@@ -738,7 +730,7 @@
     <string name="installer_system_unavailable">这个版本中不可用。选择 Shizuku 或下方的一个程序安装器</string>
     <string name="installer_shizuku_description">通过 Shizuku 在后台安装</string>
     <string name="installer_shizuku_not_running">Shizuku 未在运行。先启动它</string>
-    <string name="allow_install_unknown_apps">允许 YTDLins 安装应用，然后重试</string>
+    <string name="allow_install_unknown_apps">允许 Pelican 安装应用，然后重试</string>
     <string name="install_cancelled">安装已取消</string>
     <string name="install_failed_code">安装失败（代码 %1$s）</string>
     <string name="install_failed_incompatible">安装失败：已安装版本用不同密钥签名。先卸载它</string>

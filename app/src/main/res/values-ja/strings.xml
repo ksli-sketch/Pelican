@@ -66,7 +66,6 @@
     <string name="you_are_going_to_delete_multiple_items">複数の項目を削除します</string>
     <string name="delete_file_too">この端末からファイルを削除</string>
     <string name="delete_files_too">この端末からファイルを削除</string>
-    <string name="source_code">ソースコード</string>
     <string name="update_app">更新を確認</string>
     <string name="search">検索</string>
     <string name="download_all">全ファイルダウンロード</string>
@@ -155,8 +154,6 @@
     <string name="in_queue">順番待ち</string>
     <string name="clear_cancelled">キャンセル済みの項目を消去</string>
     <string name="items_imported">インポートされました</string>
-    <string name="help_translate">翻訳にご協力ください</string>
-    <string name="help_translate_summary">ウェブサイト にて本アプリを翻訳できます</string>
     <string name="restart">再起動</string>
     <string name="download_rescheduled_to">スケジュールされたダウンロード:</string>
     <string name="file_size">ファイルサイズ</string>
@@ -308,7 +305,6 @@
     <string name="license">ライセンス</string>
     <string name="download_already_exists_summary">再ダウンロードしますか?</string>
     <string name="modify_download_card">ダウンロードカードの変更</string>
-    <string name="security">セキュリティ</string>
     <string name="remember_download_type">ダウンロードの種類を記憶</string>
     <string name="remember_download_type_summary">最後に開いたダウンロードの種類を選択する</string>
     <string name="length">長さ</string>
@@ -319,7 +315,6 @@
     <string name="buffer_size_summary">ダウンロードで一時保存する量。例 1024 や 16K (初期値 1024)</string>
     <string name="buffer_size">バッファの大きさ</string>
     <string name="preferred_audio_language">優先する音声用の言語</string>
-    <string name="changelog">更新履歴</string>
     <string name="app">アプリ</string>
     <string name="source">取得元</string>
     <string name="cut_unavailable_please_update_item">カット機能を使うにはこの項目のデータを更新する必要があります</string>

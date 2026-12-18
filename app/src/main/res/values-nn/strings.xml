@@ -27,7 +27,6 @@
     <string name="directories">Mapper</string>
     <string name="video_directory">Videomappe</string>
     <string name="ytdl_update_hint">Nyttig dersom du har hentevanskar</string>
-    <string name="source_code">Kjeldekoden</string>
     <string name="search_hint">Søk eller set inn ei nettadresse</string>
     <string name="download_notification_channel_name">Henta filer</string>
     <string name="you_are_in_latest_version">Nyttar den nyaste utgåva</string>
@@ -97,8 +96,6 @@
     <string name="redownload">Hent att</string>
     <string name="split_by_chapters">Del opp etter kapittel</string>
     <string name="items_imported">Ting førte inn</string>
-    <string name="help_translate">Omset</string>
-    <string name="help_translate_summary">Omset denne appen til tunga di med Weblate</string>
     <string name="restart">Byrj om</string>
     <string name="file_size">Filstorleik</string>
     <string name="clear_temporary_files">Tøm mellombelse filer</string>

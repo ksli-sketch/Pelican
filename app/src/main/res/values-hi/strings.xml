@@ -32,7 +32,6 @@
     <string name="version">संस्करण</string>
     <string name="command_directory">कस्टम कमांड फ़ोल्डर</string>
     <string name="couldnt_find_apk">उपयुक्त APK नहीं मिला</string>
-    <string name="source_code">सोर्स कोड</string>
     <string name="failed_download">फ़ाइल डाउनलोड नहीं हो सकी</string>
     <string name="search_hint">खोजें / URL डालें</string>
     <string name="ytdl_updating_started">नया संस्करण डाउनलोड हो रहा है</string>
@@ -55,7 +54,6 @@
     <string name="delete_files_too">डिवाइस से फ़ाइलें मिटाएं</string>
     <string name="you_are_going_to_delete_multiple_items">एक से ज़्यादा आइटम मिटाए जा रहे है</string>
     <string name="new_template">नया खाका</string>
-    <string name="help_translate_summary">वेबलेट का उपयोग करके इस ऐप का अपनी भाषा में अनुवाद करें</string>
     <string name="save_dir">सहेजने के लिए डायरेक्टरी</string>
     <string name="add_chapters_summary">वीडियो के अध्यायों के रूप में YouTube / SponsorBlock खंडों को चिह्नित करें</string>
     <string name="save_thumb">थंबनेल सहेजें</string>
@@ -222,7 +220,6 @@
     <string name="preferred_download_type_summary">डाउनलोड कार्ड के लिए डिफ़ॉल्ट टैब खुल जाएगा</string>
     <string name="preferred_download_type">पसंदीदा डाउनलोड प्रकार</string>
     <string name="downloads_running_try_later">डाउनलोड वर्कर चल रहा है। बाद में पुन: प्रयास</string>
-    <string name="help_translate">अनुवाद में मदद करें</string>
     <string name="download_rescheduled_to">डाउनलोड करने के लिए पुनर्निर्धारित:</string>
     <string name="link_you_copied">आपके द्वारा कॉपी किया गया लिंक</string>
     <string name="download_over_metered_networks">मीटरयुक्त कनेक्शन पर डाउनलोड करें</string>
@@ -310,7 +307,6 @@
     <string name="license">लाइसेंस</string>
     <string name="download_already_exists_summary">क्या आप अब भी डाउनलोड करना चाहते हैं\?</string>
     <string name="modify_download_card">डाउनलोड कार्ड संशोधित करें</string>
-    <string name="security">सुरक्षा</string>
     <string name="length">लंबाई</string>
     <string name="export_file">फ़ाइल निर्यात करें</string>
     <string name="errored_downloads">त्रुटियुक्त डाउनलोड</string>
@@ -319,7 +315,6 @@
     <string name="buffer_size_summary">डाउनलोड बफ़र का आकार, उदा. 1024 या 16K (डिफ़ॉल्ट 1024 है)</string>
     <string name="ytdl_source">yt-dlp स्रोत</string>
     <string name="buffer_size">बफ़र का आकार</string>
-    <string name="changelog">चैंजलॉग</string>
     <string name="app">ऐप</string>
     <string name="source">स्रोत</string>
     <string name="cut_unavailable_please_update_item">कट सुविधा का उपयोग करने में सक्षम होने के लिए आपको आइटम डेटा को अपडेट करना होगा</string>

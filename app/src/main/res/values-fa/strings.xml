@@ -66,7 +66,6 @@
     <string name="search">جستجو</string>
     <string name="ytdl_update_hint">نکته مفید هنگام دانلود آپدیت ها</string>
     <string name="search_hint">جستجو یا وارد کردن لینک</string>
-    <string name="source_code">سورس کد</string>
     <string name="you_are_in_latest_version">استفاده از آخرین ورژن</string>
     <string name="ytdl_already_updating">در حال نصب ورژن جدید</string>
     <string name="ytdl_updating_started">در حال دانلود ورژن جدید</string>
@@ -200,7 +199,6 @@
     <string name="clear_errored">پاک‌سازی ارور ها</string>
     <string name="split_by_chapters">جداسازی براساس چپتر ها</string>
     <string name="items_imported">آیتم ها ایمپورت شد</string>
-    <string name="help_translate">کمک به ترجمه</string>
     <string name="restart">راه اندازی دوباره</string>
     <string name="download_rescheduled_to">برنامه‌ریزی برای دانلود در:</string>
     <string name="file_size">سایز فایل</string>
@@ -263,7 +261,6 @@
     <string name="confirm_delete_logs_desc">حذف همیشگی کل لیست لاگ</string>
     <string name="access_all_directories">اجازه دسترسی به تمام پوشه ها</string>
     <string name="clear_cancelled">پاک‌سازی لغو شد</string>
-    <string name="help_translate_summary">این برنامه را با weblate به زبان خودتان ترجمه کنید</string>
     <string name="cache_cleared">فایل‌های موقت پاک شدند</string>
     <string name="freespace">فضای خالی</string>
     <string name="new_cut">برش جدید</string>
@@ -324,7 +321,6 @@
     <string name="add">افزودن</string>
     <string name="back">عقب</string>
     <string name="all_queries_finished">همهٔ صف‌ها پردازش شده‌اند</string>
-    <string name="changelog">فهرست تغییرها</string>
     <string name="source">منبع</string>
     <string name="app">برنامه</string>
     <string name="disabled">غیرفعال</string>
@@ -342,7 +338,6 @@
     <string name="length">طول</string>
     <string name="embed_metadata">تعبیهٔ متادیتا</string>
     <string name="preferred_audio_codec">Codec صوتی ترجیحی</string>
-    <string name="security">امنیت</string>
     <string name="license">مجوز</string>
     <string name="download_already_exists_summary">آیا هنوز هم می‌خواهید دریافت کنید؟</string>
     <string name="schedule">زمان‌بندی</string>

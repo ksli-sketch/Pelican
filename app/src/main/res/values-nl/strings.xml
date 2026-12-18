@@ -33,7 +33,6 @@
     <string name="confirm_delete_history">Bevestigen</string>
     <string name="search_hint">Zoek of voer URL in</string>
     <string name="downloads">Downloads</string>
-    <string name="source_code">Bron­code</string>
     <string name="open_file">Bestand openen</string>
     <string name="you_are_going_to_delete">Verwĳderen</string>
     <string name="version">Versie</string>
@@ -148,7 +147,6 @@
     <string name="clear_errored">Met fout wissen</string>
     <string name="restart">Herstarten</string>
     <string name="items_imported">Items geïmporteerd</string>
-    <string name="help_translate">Help mee vertalen</string>
     <string name="file_size">Bestands­grootte</string>
     <string name="ytdl_version">Versie van yt-dlp</string>
     <string name="freespace">Vrĳe ruimte</string>
@@ -177,7 +175,6 @@
     <string name="monochrome">Mono­chroom</string>
     <string name="downloaded">"Gedownload: "</string>
     <string name="hour">Uur</string>
-    <string name="changelog">Wĳzigings­logboek</string>
     <string name="source">Bron</string>
     <string name="app">App</string>
     <string name="disabled">Uitgeschakeld</string>
@@ -193,7 +190,6 @@
     <string name="scheduling">Plannen</string>
     <string name="loading">Laden</string>
     <string name="length">Lengte</string>
-    <string name="security">Beveiliging</string>
     <string name="ignore">Negeren</string>
     <string name="dismiss">Afwĳzen</string>
     <string name="all">Alle</string>
@@ -319,7 +315,6 @@
     <string name="shortcuts_desc">Gebruik veel­gebruikte opdrachten om sjablonen te maken</string>
     <string name="preferred_download_type_summary">Standaard­tabblad waarop de download­kaart wordt geopend</string>
     <string name="access_all_directories">Toegang geven tot alle mappen</string>
-    <string name="help_translate_summary">Vertaal deze app naar uw taal door middel van Weblate</string>
     <string name="downloads_running_try_later">Download­werker wordt uitgevoerd. Probeer het later nog eens</string>
     <string name="restrict_filenames_summary">Beperk bestands­namen tot alleen ASCII-tekens en vermĳd ‘&amp;’ en spaties in bestandsnamen</string>
     <string name="confirm_terminate">Stopt alle downloads en sluit de app geforceerd af</string>
@@ -524,7 +519,7 @@
     </plurals>
     <string name="rescan_from_scratch">Herscan vanaf begin</string>
     <string name="selected_cuts">Geselecteerde fragmenten</string>
-    <string name="welcome_title">Welcom bij YTDLnis</string>
+    <string name="welcome_title">Welcom bij Pelican</string>
     <string name="welcome_restore_backup">Herstel met backup</string>
     <string name="welcome_perm_storage">Opslag toegang</string>
 </resources>

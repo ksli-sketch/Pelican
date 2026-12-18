@@ -14,7 +14,6 @@
     <string name="ytdl_update_hint">Petua berguna semasa memuat turun kemas kini</string>
     <string name="video_directory">Folder video</string>
     <string name="update_ytdl">Kemaskini versi baharu yt-dlp</string>
-    <string name="source_code">Sumber kod</string>
     <string name="search_hint">Cari atau masukkan URL</string>
     <string name="failed_download">Tidak boleh muat turun fail</string>
     <string name="you_are_in_latest_version">Sedang menggunakan versi terbaru</string>
@@ -58,9 +57,7 @@
     <string name="select">Pilih</string>
     <string name="access_all_directories">Benarkan akses ke semua direktori</string>
     <string name="redownload">Muat turun semula</string>
-    <string name="help_translate">Bantu penterjemahan</string>
     <string name="file_size">Saiz fail</string>
-    <string name="help_translate_summary">Terjemahkan aplikasi ini kepada bahasa anda menggunakan Weblate</string>
     <string name="restart">Ulang semula</string>
     <string name="clear_temporary_files">Kosongkan fail sementara</string>
     <string name="downloads_running_try_later">Pekerja muat turun sedang berjalan. Cuba lagi kemudian</string>
@@ -109,7 +106,6 @@
     <string name="monthly">Bulanan</string>
     <string name="subtitles">Sari Kata</string>
     <string name="copy_url">Salin URL</string>
-    <string name="security">Sekuriti</string>
     <string name="ytdl_source">Sumber yt-dlp</string>
     <string name="all">Semua</string>
     <string name="license">Lesen</string>
@@ -342,7 +338,6 @@
     <string name="buffer_size">Saiz penimbal</string>
     <string name="buffer_size_summary">Saiz penimbal muat turun, contohnya 1024 atau 16K (lalai ialah 1024)</string>
     <string name="preferred_audio_language">Bahasa audio pilihan</string>
-    <string name="changelog">Log Perubahan</string>
     <string name="app">Aplikasi</string>
     <string name="cut_unavailable_please_update_item">Anda perlu mengemas kini data item untuk dapat menggunakan ciri potong</string>
     <string name="changed_path_for_everyone_to">Laluan muat turun setiap item telah diubah kepada:</string>

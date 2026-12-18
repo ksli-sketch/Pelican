@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">เคล็ดลับที่มีประโยชน์ขณะอัปเดต</string>
     <string name="update_ytdl">อัปเดต yt-dlp เป็นเวอร์ชันใหม่</string>
     <string name="about">เกี่ยวกับ</string>
-    <string name="source_code">ซอร์สโค้ด</string>
     <string name="search_hint">ค้นเบิ่งหรือวาง URL วางลงนี่</string>
     <string name="failed_download">หาไฟล์ดาวน์โหลดบ่ได้</string>
     <string name="download_notification_channel_name">ไฟล์ดาวน์โหลด</string>

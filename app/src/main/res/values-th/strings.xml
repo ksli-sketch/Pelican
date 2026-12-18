@@ -122,16 +122,13 @@
     <string name="use_sponsorblock">ใช้ SponsorBlock</string>
     <string name="use_scheduler">ดาวน์โหลดในเวลาที่กำหนด</string>
     <string name="loading">กำลังโหลด</string>
-    <string name="security">ความปลอดภัย</string>
     <string name="confirm_terminate">หยุดการดาวน์โหลดทั้งหมดและบังคับปิดแอป</string>
     <string name="dont_ask_again">อย่าถามอีก</string>
     <string name="ignore_battery_optimization">ละเว้นการเพิ่มประสิทธิภาพแบตเตอรี่</string>
     <string name="subtitle_languages">ภาษาของคำบรรยาย</string>
     <string name="material_you">Material You (แมตทีเรียล ยู)</string>
     <string name="auto_update_ytdlp">อัปเดต yt-dlp อัตโนมัติ</string>
-    <string name="source_code">ซอร์สโค้ด</string>
     <string name="preferred_audio_language">เสียงของภาษาที่ต้องการ</string>
-    <string name="changelog">ประวัติการอัปเดต</string>
     <string name="cut_unavailable_please_update_item">คุณต้องอัปเดตข้อมูลรายการเพื่อที่จะใช้ฟีเจอร์การตัดได้</string>
     <string name="changed_path_for_everyone_to">เปลี่ยนเส้นทางไฟล์ที่ดาวน์โหลดทั้งหมดไปที่:</string>
     <string name="all">ทั้งหมด</string>
@@ -195,8 +192,6 @@
     <string name="update">อัปเดต</string>
     <string name="select">เลือก</string>
     <string name="selected">เลือกแล้ว</string>
-    <string name="help_translate">ช่วยในการแปลภาษา</string>
-    <string name="help_translate_summary">แปลแอปนี้เป็นภาษาของคุณโดยใช้ Weblate</string>
     <string name="restart">รีสตาร์ท</string>
     <string name="file_size">ขนาดไฟล์</string>
     <string name="link_you_copied">ลิงค์ที่คุณคัดลอก</string>
@@ -559,7 +554,7 @@
     <plurals name="every_minutes">
         <item quantity="other">ทุกๆ %d นาที</item>
     </plurals>
-    <string name="bgutils_info">ผู้ให้บริการรหัสยืนยันแหล่งที่มา (POT) สำหรับ yt-dlp\nเมื่อเปิดใช้งาน YTDLnis จะทำหน้าที่เป็นเซิร์ฟเวอร์ HTTP เพื่อสร้างรหัส POT พร้อมทั้งติดตั้งปลั๊กอินที่เกี่ยวข้องเพื่อให้ yt-dlp เรียกใช้งาน</string>
+    <string name="bgutils_info">ผู้ให้บริการรหัสยืนยันแหล่งที่มา (POT) สำหรับ yt-dlp\nเมื่อเปิดใช้งาน Pelican จะทำหน้าที่เป็นเซิร์ฟเวอร์ HTTP เพื่อสร้างรหัส POT พร้อมทั้งติดตั้งปลั๊กอินที่เกี่ยวข้องเพื่อให้ yt-dlp เรียกใช้งาน</string>
     <string name="bgutils_pot_generation_script">สคริปต์การสร้าง</string>
     <string name="bgutils_pot_generation_script_summary">การเรียกใช้งาน yt-dlp ในแต่ละครั้ง จะทำให้ระบบเกิดภาระงาน (Overhead) จากการต้องเปิดกระบวนการรันไทม์ JavaScript (JS Runtime Process) ใหม่เพื่อรันสคริปต์ ไม่แนะนำให้ใช้วิธีนี้หากมีการทำงานพร้อมๆ กันเป็นจำนวนมาก (High Concurrency)</string>
     <string name="bgutils_pot_server_summary">นี่คือเซิร์ฟเวอร์ HTTP แบบ JavaScript บนพอร์ต 4416 หากเซิร์ฟเวอร์หยุดทำงาน ระบบจะเปิดใช้งานให้โดยอัตโนมัติเมื่อคิวดาวน์โหลดเริ่มทำงาน หรือเมื่อถึงกำหนดเวลาตรวจสอบแหล่งข้อมูล หากต้องการปิดการทำงาน คุณต้องเข้าไปสั่งปิดด้วยตนเองจากแถบการแจ้งเตือน!</string>
@@ -571,7 +566,7 @@
     <string name="notset">ไม่ได้ตั้งค่า</string>
     <string name="external">ภายนอก</string>
     <string name="exit">ออก</string>
-    <string name="packages_description">แพ็กเกจ (Packages) คือแอปพลิเคชันเสริมที่ YTDLnis ใช้เพื่อช่วยในการทำงานของคำสั่ง yt-dlp ซึ่งบางแพ็กเกจจะถูกติดตั้งมาพร้อมกับตัวแอปอยู่แล้ว แต่คุณสามารถติดตั้งเวอร์ชันที่ใหม่กว่าที่มีการเผยแพร่ออกมาได้เอง โดยไม่จำเป็นต้องอัปเดตตัวแอปหลัก ซึ่งไฟล์ APK ที่คุณติดตั้งเข้าไปใหม่นี้ จะเข้าไปแทนที่เวอร์ชันเดิมที่มาพร้อมกับแอปพลิเคชัน</string>
+    <string name="packages_description">แพ็กเกจ (Packages) คือแอปพลิเคชันเสริมที่ Pelican ใช้เพื่อช่วยในการทำงานของคำสั่ง yt-dlp ซึ่งบางแพ็กเกจจะถูกติดตั้งมาพร้อมกับตัวแอปอยู่แล้ว แต่คุณสามารถติดตั้งเวอร์ชันที่ใหม่กว่าที่มีการเผยแพร่ออกมาได้เอง โดยไม่จำเป็นต้องอัปเดตตัวแอปหลัก ซึ่งไฟล์ APK ที่คุณติดตั้งเข้าไปใหม่นี้ จะเข้าไปแทนที่เวอร์ชันเดิมที่มาพร้อมกับแอปพลิเคชัน</string>
     <string name="bgutils_pot_generation_script_info">ในการใช้งาน BgUtils POT Provider แอปจำเป็นต้องดาวน์โหลดคลังข้อมูล \'Brainicism/bgutil-ytdlp-pot-provider\' จาก GitHub และเริ่มขั้นตอนการติดตั้ง ซึ่งอาจใช้เวลาสักครู่ ดำเนินการต่อเลยหรือไม่?</string>
     <string name="burn_subs">ฝังคำบรรยายลงในวิดีโอ</string>
     <string name="check_clipboard_home_summary">ตรวจหาลิงก์ (URL) จากคลิปบอร์ดโดยอัตโนมัติเมื่ออยู่ที่หน้าแรก</string>

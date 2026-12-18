@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">Pasâhna â dao hai nota hmâdaotlapa pahno byuhpazy</string>
     <string name="update_ytdl">A thieh chaipa vâsie lâta yt-dlp he pasâh teh</string>
     <string name="about">Thâtih</string>
-    <string name="source_code">Kôd hnawh</string>
     <string name="search_hint">Tlua chvk URL khô</string>
     <string name="failed_download">Faih adao thei vei</string>
     <string name="download_notification_channel_name">Faih adaopazy</string>

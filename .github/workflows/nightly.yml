@@ -54,7 +54,7 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          pattern: "YTDLnis APK release * generated"
+          pattern: "Pelican APK release * generated"
           path: apks
           merge-multiple: true
 
@@ -67,10 +67,6 @@ jobs:
             echo
             echo "## Commits"
             git log --no-merges --pretty='* %s (%h)' ${range:--20 HEAD}
-            if [ -n "$prev" ]; then
-              echo
-              echo "**Full Changelog**: https://github.com/${GITHUB_REPOSITORY}/compare/${prev::7}...${GITHUB_SHA::7}"
-            fi
           } > notes.md
           cat notes.md
 

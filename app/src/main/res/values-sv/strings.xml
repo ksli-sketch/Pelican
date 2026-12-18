@@ -119,7 +119,6 @@
     <string name="ytdl_update_hint">Användbart tips medans uppdatering laddas ner</string>
     <string name="update_ytdl">Uppdatera yt-dlp till nya versionen</string>
     <string name="about">Om</string>
-    <string name="source_code">Källkod</string>
     <string name="search_hint">Sök eller infoga URL</string>
     <string name="failed_download">Det gick inte att ladda ner filen</string>
     <string name="download_notification_channel_name">Filnerladdningar</string>
@@ -190,8 +189,6 @@
     <string name="clear_cancelled">Rensa avbrutna</string>
     <string name="split_by_chapters">Dela upp efter kapitel</string>
     <string name="items_imported">Objekt importerade</string>
-    <string name="help_translate">Hjälp till att översätta</string>
-    <string name="help_translate_summary">Översätt den här appen till ditt språk med Weblate</string>
     <string name="download_rescheduled_to">Nerladdningen planerad till:</string>
     <string name="file_size">Filstorlek</string>
     <string name="clear_temporary_files">Rensa cache-mapp</string>
@@ -272,12 +269,10 @@
     <string name="remember_download_type_summary">Välj den senast öppnade nerladdningstypen för det aktuella objektet</string>
     <string name="user_agent_header">User-Agent-rubrik</string>
     <string name="length">Längd</string>
-    <string name="security">Säkerhet</string>
     <string name="license">Licens</string>
     <string name="download_already_exists_summary">Vill du fortfarande ladda ner?</string>
     <string name="buffer_size">Buffertstorlek</string>
     <string name="preferred_audio_language">Föredraget ljudspråk</string>
-    <string name="changelog">Ändringslogg</string>
     <string name="source">Källa</string>
     <string name="app">App</string>
     <string name="changed_path_for_everyone_to">Ändrade varje objekts nerladdningssökväg till:</string>

@@ -9,7 +9,6 @@
     <string name="ytdl_update_hint">Uporabno, če imate težave s prenosom</string>
     <string name="update_ytdl">Posodobite yt-dlp na novo različico</string>
     <string name="about">O aplikaciji</string>
-    <string name="source_code">Izvorna koda</string>
     <string name="search_hint">Išči ali vstavi URL</string>
     <string name="failed_download">Datoteke ni bilo mogoče prenesti</string>
     <string name="download_notification_channel_name">Prenosi datotek</string>
@@ -201,8 +200,6 @@
     <string name="clear_errored">Počisti napake</string>
     <string name="split_by_chapters">Razdeli na poglavja</string>
     <string name="items_imported">Uvoženi elementi</string>
-    <string name="help_translate">Pomagaj prevesti</string>
-    <string name="help_translate_summary">Prevedi to aplikacijo v svoj jezik z uporabo Weblate</string>
     <string name="clear_temporary_files_summary">Izbrišite predpomnjene datoteke, infojsone in druge začasne konfiguracije</string>
     <string name="downloads_running_try_later">Proces prenosa se izvaja. Poskusi znova kasneje</string>
     <string name="ytdl_version">Različica yt-dlp</string>
@@ -288,7 +285,6 @@
     <string name="remember_download_type_summary">Izberite zadnjo odprto vrsto prenosa za trenutni element</string>
     <string name="user_agent_header">Glava User-Agenta</string>
     <string name="length">Dolžina</string>
-    <string name="security">Varnost</string>
     <string name="license">Licenca</string>
     <string name="download_already_exists_summary">Ali še vedno želite prenesti?</string>
     <string name="schedule">Razpored</string>
@@ -299,7 +295,6 @@
     <string name="buffer_size">Velikost medpomnilnika</string>
     <string name="buffer_size_summary">Velikost medpomnilnika za prenos, npr. 1024 ali 16K (privzeto je 1024)</string>
     <string name="preferred_audio_language">Prednostni jezik zvoka</string>
-    <string name="changelog">Dnevnik sprememb</string>
     <string name="source">Vir</string>
     <string name="app">Aplikacija</string>
     <string name="cut_unavailable_please_update_item">Za uporabo funkcije rezanja morate posodobiti podatke o elementu</string>

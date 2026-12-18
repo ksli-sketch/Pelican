@@ -18,7 +18,7 @@ This is a feature request that is long overdue. When implementing newpipe extrac
 So you can filter between videos, shorts, livestreams and choose to just download those by long pressing etc etc.
 In case newpipe fails and it defaults to yt-dlp, proper channel playlist parsing is not yet possible.
 You can track the issue i have created here:
-https://github.com/yt-dlp/yt-dlp/issues/10827
+yt-dlp issue 10827
 
 ## Other fixes
 

@@ -2,7 +2,6 @@
 <resources>
     <string name="worst_quality">أدنى جودة</string>
     <string name="about">About yt-dl</string>
-    <string name="source_code">Source code</string>
     <string name="search_hint">URL search tip</string>
     <string name="failed_download">The file cannot be downloaded</string>
     <string name="you_are_in_latest_version">Latest version of yt-dl installed</string>

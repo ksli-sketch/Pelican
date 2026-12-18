@@ -1,4 +1,4 @@
-# YTDLnis Changelog
+# Pelican Changelog
 
 > # 1.9.1.1 (2026-11)
 
@@ -95,7 +95,7 @@ Now on github and f-droid flavours of the app, python 3.14 is preinstalled withi
 - websockets
 - urllib
 
-For people who are not aware, YTDLnis has a plugin system where you can upgrade packages like python,ffmpeg, nodejs,deno etc without needing to update the app itself. You can update on your own too in the updating section, packages.
+For people who are not aware, Pelican has a plugin system where you can upgrade packages like python,ffmpeg, nodejs,deno etc without needing to update the app itself. You can update on your own too in the updating section, packages.
 Note. Curl cffi is only released on arm64, but the rest can just take advantage of the new python and the new libraries. When curl-cffi is built for other arch, expect a new release of python in packages section in the settings.
 
 ## BGUtils POT Provider
@@ -216,7 +216,7 @@ ffmpeg 7.1.1 is available to download of course.
 
 Since beyond skd28 downloadable executables can't execute, the only way to make them executable is if they are part of jniLibs inside the app OR inside another app. So now downloadable packages are shipped as apks u can install. The app will immediately recognize them.
 
-The package apks are simply empty apps with jniLibs folder in them containing libxxx.so and libxxx.zip.so. libxxx.zip.so are extracted within the ytdlnis internal directory, and libxxx.so is accessible throughout the android system.
+The package apks are simply empty apps with jniLibs folder in them containing libxxx.so and libxxx.zip.so. libxxx.zip.so are extracted within the pelican internal directory, and libxxx.so is accessible throughout the android system.
 
 ## YoutubeDL-Android rewrite
 
@@ -409,7 +409,7 @@ Also if you select a sublist and try to update formats and decide to update in t
 
 ## For advanced users:
 
-For anyone who is using intent arguments in YTDLnis for automation, the COMMAND argument has been removed. This is due to a found security vulnerability by SonarPaul where user information and app integrity could be compromised. Read the pdf for more information in the YTDLnis Updates Telegram Channel.
+For anyone who is using intent arguments in Pelican for automation, the COMMAND argument has been removed. This is due to a found security vulnerability by SonarPaul where user information and app integrity could be compromised. Read the pdf for more information in the Pelican Updates Telegram Channel.
 
 If you were using that argument for extra commands with audio/video downloads, you could make a command template about it and use it as extra command and also add a url regex if you want.
 
@@ -521,7 +521,7 @@ This version has database updates. It's very unlikely you will face issues but m
 - made add cookies dialog a bottom sheet to make the cookie text more visible
 - added ability to set playlist name as album name when enabling "Use Playlist name as Album Metadata" in the settings
 - added ability to backup logs as .txt file
-- organized backups to their respective folders inside the YTDLnis folder. This includes logs, settings backups, and cookie exports
+- organized backups to their respective folders inside the Pelican folder. This includes logs, settings backups, and cookie exports
 
 # Po Tokens & Player Clients
 
@@ -664,7 +664,7 @@ This is a feature request that is long overdue. When implementing newpipe extrac
 So you can filter between videos, shorts, livestreams and choose to just download those by long pressing etc etc.
 In case newpipe fails and it defaults to yt-dlp, proper channel playlist parsing is not yet possible.
 You can track the issue i have created here:
-https://github.com/yt-dlp/yt-dlp/issues/10827
+yt-dlp issue 10827
 
 ## Other fixes
 
@@ -702,7 +702,7 @@ I could've released this sooner but i have been busy :/
 
 # What's Changed
 
-- Fix App crashing with exception "com.deniscerri.ytdl.database.viewmodel.DownloadViewModel.checkIfAllProcessingItemsHaveSameType(Unknown Source:21)..."
+- Fix App crashing with exception "com.akumaki.pelican.database.viewmodel.DownloadViewModel.checkIfAllProcessingItemsHaveSameType(Unknown Source:21)..."
 - Added option in download settings to use AlarmManager instead of WorkManager for scheduled downloads to improve accuracy
 - When updating formats for multiple items, now the app remembers what items don't need new formats and skips them to save time and data
 - Moved format source from the bottom of the format list to the filter bottom sheet
@@ -1655,7 +1655,7 @@ updated mp3 and mp4 tags to audio and video
 
 > # 1.3.0 (2022-09)
 
-changed folder structure to ytdlnis instead of ytdl
+changed folder structure to pelican instead of ytdl
 when downloads are finished, history fragment updates itself
 changed video duration of livestreams to LIVE
 Fixed update dialog showing when you dont have internet

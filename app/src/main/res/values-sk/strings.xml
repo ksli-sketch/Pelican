@@ -25,7 +25,6 @@
     <string name="limit_rate_summary">Maximálna rýchlosť sťahovania (v bajtoch za sekundu), napr. 50k alebo 4.2M</string>
     <string name="confirm_delete_history">Potvrdiť</string>
     <string name="search_hint">Hľadať alebo vložiť adresu URL</string>
-    <string name="source_code">Zdrojový kód</string>
     <string name="you_are_going_to_delete">Vymaže sa</string>
     <string name="version">Verzia</string>
     <string name="concurrent_fragments_summary">Počet fragmentov videa DASH/HLS, ktoré možno sťahovať súbežne</string>
@@ -119,7 +118,6 @@
     <string name="monochrome">Monochrómny</string>
     <string name="format_id">Formát ID</string>
     <string name="subtitle_languages">Jazyk titulkov</string>
-    <string name="help_translate">Pomôžte s prekladom</string>
     <string name="enable_mtime_summary">Nastaví hlavičku HTTP Last-Modified ako čas poslednej úpravy</string>
     <string name="preferred_download_type_summary">Predvolená karta, ktorá sa otvorí pri sťahovaní</string>
     <string name="redownload">Znova stiahnuť</string>
@@ -147,7 +145,6 @@
     <string name="download_queue">Sťahovacie pásmo</string>
     <string name="please_wait">Počkajte, prosím</string>
     <string name="error_restarting_download">Chyba pri pokuse o reštartovanie sťahovania</string>
-    <string name="help_translate_summary">Preložte túto aplikáciu do svojho jazyka pomocou Weblate</string>
     <string name="remove_search_history">Vymazať históriu vyhľadávania</string>
     <string name="confirm_terminate">Ukončí všetky sťahovania a vynútene zatvorí aplíkáciu</string>
     <string name="errored">Chybné</string>
@@ -306,7 +303,6 @@
     <string name="auto_update_ytdlp">Automatická aktualizácia yt-dlp</string>
     <string name="subtitle_format">Formát titulkov</string>
     <string name="loading">Načítanie</string>
-    <string name="security">Zabezpečenie</string>
     <string name="buffer_size_summary">Veľkosť vyrovnávacej pamäte na sťahovanie, napr. 1024 alebo 16K (predvolená hodnota je 1024)</string>
     <string name="ytdl_source">Zdroj yt-dlp</string>
     <string name="remember_download_type">Zapamätať si typ sťahovania</string>
@@ -314,7 +310,6 @@
     <string name="remember_download_type_summary">Vyberie naposledy otvorený typ sťahovania pre aktuálnu položku</string>
     <string name="length">Dĺžka</string>
     <string name="force_keyframes_summary">Pomalší proces, ale presnejšie strihy</string>
-    <string name="changelog">Zoznam zmien</string>
     <string name="cut_unavailable_please_update_item">Aby ste mohli použiť funkciu strihu, musíte aktualizovať údaje o položke</string>
     <string name="app">Aplikácia</string>
     <string name="modify_download_card">Upraviť kartu sťahovania</string>
@@ -594,7 +589,7 @@
     </plurals>
     <string name="bgutils_pot_generation_script">Skript na generovanie</string>
     <string name="bgutils_pot_generation_server">HTTP server</string>
-    <string name="bgutils_info">Poskytovateľ tokenu overenia pôvodu (POT) pre yt-dlp.\nAk je zapnutý, YTDLnis hostí HTTP server, ktorý generuje POT a nainštaluje súvisiaci plugin, ktorý yt-dlp používa.</string>
+    <string name="bgutils_info">Poskytovateľ tokenu overenia pôvodu (POT) pre yt-dlp.\nAk je zapnutý, Pelican hostí HTTP server, ktorý generuje POT a nainštaluje súvisiaci plugin, ktorý yt-dlp používa.</string>
     <string name="bgutils_pot_generation_script_summary">Každé volanie yt-dlp so sebou prináša dodatočnú záťaž v podobe spustenia nového procesu js runtime na vykonanie skriptu. Táto metóda sa neodporúča pri vysokej miere súbežnosti.</string>
     <string name="bgutils_pot_server_summary">Toto je JavaScript HTTP server na porte 4416. Ak je vypnutý, server sa automaticky spustí, keď sa začne vykonávať fronta sťahovania, alebo keď je naplánované sledovanie zdrojov. Na vypnutie ho musíte manuálne vypnúť z notifikácií!</string>
     <string name="please_install_package">Prosím, nainštalujte balíček %s</string>
@@ -605,7 +600,7 @@
     <string name="notset">Nenastavené</string>
     <string name="external">Externé</string>
     <string name="exit">Ukončiť</string>
-    <string name="packages_description">Balíčky sú pomocné aplikácie, ktoré YTDLnis využíva na spracovanie príkazov yt-dlp. Niektoré z nich sú už jeho súčasťou, ale môžete si nainštalovať novšie verzie, ktoré sú zverejnené, bez toho, aby ste museli aktualizovať aplikáciu. Inštalované aplikácie nahradia zapracovanú verziu, ktorú aplikácia používa.</string>
+    <string name="packages_description">Balíčky sú pomocné aplikácie, ktoré Pelican využíva na spracovanie príkazov yt-dlp. Niektoré z nich sú už jeho súčasťou, ale môžete si nainštalovať novšie verzie, ktoré sú zverejnené, bez toho, aby ste museli aktualizovať aplikáciu. Inštalované aplikácie nahradia zapracovanú verziu, ktorú aplikácia používa.</string>
     <string name="bgutils_pot_generation_script_info">Aby bolo možné používať poskytovateľa POT BgUtils, aplikácia musí stiahnuť repozitár Brainicism/bgutil-ytdlp-pot-provider z GitHubu a spustiť inštaláciu. Dokončenie tohto procesu môže chvíľu trvať. Pokračovať teraz?</string>
     <string name="check_clipboard_home_summary">Automaticky rozpoznať URL adresy v schránke na domovskej obrazovke</string>
     <string name="check_clipboard_home">Skontrolovať schránku na domovskej obrazovke</string>
@@ -663,17 +658,14 @@
     <string name="download_anyway">Stiahnuť aj tak</string>
     <string name="write_ytdlp_terminal">Automaticky napísať yt-dlp do terminálu</string>
     <string name="clear">Vymazať</string>
-    <string name="welcome_title">Vitajte v YTDLnis</string>
+    <string name="welcome_title">Vitajte v Pelican</string>
     <string name="welcome_subtitle">Sťahujte video a zvuk pomocou yt-dlp. Najprv si nastavíme niekoľko vecí.</string>
     <string name="welcome_get_started">Začíname</string>
     <string name="welcome_restore_backup">Obnoviť zo zálohy</string>
     <string name="welcome_restore_failed">Túto zálohu sa nepodarilo obnoviť</string>
     <string name="welcome_restoring">Obnovovanie zálohy…</string>
-    <string name="welcome_guide_title">Prečítajte si príručku</string>
-    <string name="welcome_guide_summary">Príručka pokrýva všetko o aplikácii, sťahovaní, šablónach príkazov a riešení bežných problémov. Môžete ju otvoriť kedykoľvek na webovej stránke.</string>
-    <string name="welcome_open_guide">Otvoriť príručku</string>
     <string name="welcome_permissions_title">Povolenia</string>
-    <string name="welcome_permissions_summary">YTDLnis funguje najlepšie s týmito oprávneniami. Neskôr ich môžete zmeniť v nastaveniach.</string>
+    <string name="welcome_permissions_summary">Pelican funguje najlepšie s týmito oprávneniami. Neskôr ich môžete zmeniť v nastaveniach.</string>
     <string name="welcome_perm_storage">Prístup k úložisku</string>
     <string name="welcome_perm_storage_summary">Potrebný na uloženie vašich sťahovaní do zariadenia.</string>
     <string name="welcome_perm_notifications">Notifikácie</string>
@@ -686,7 +678,7 @@
     <string name="welcome_allowed">Povolené</string>
     <string name="welcome_required">Vyžadované</string>
     <string name="welcome_updates_title">Aktualizácie</string>
-    <string name="welcome_updates_summary">Vyberte, ako má YTDLnis zostať aktuálny.</string>
+    <string name="welcome_updates_summary">Vyberte, ako má Pelican zostať aktuálny.</string>
     <string name="welcome_next">Ďalej</string>
     <string name="welcome_finish">Dokončiť</string>
     <string name="lyrics">Texty piesní</string>
@@ -736,7 +728,7 @@
     <string name="installer_system_unavailable">V tomto zostavení nie je dostupný. Vyberte Shizuku alebo inštalačnú aplikáciu nižšie</string>
     <string name="installer_shizuku_description">Inštaluje na pozadí cez Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku nie je spustené. Najprv ho spustite</string>
-    <string name="allow_install_unknown_apps">Povoľte YTDLnis inštalovať aplikácie a skúste to znova</string>
+    <string name="allow_install_unknown_apps">Povoľte Pelican inštalovať aplikácie a skúste to znova</string>
     <string name="install_cancelled">Inštalácia bola zrušená</string>
     <string name="install_failed_code">Inštalácia zlyhala (kód %1$s)</string>
     <string name="install_failed_incompatible">Inštalácia zlyhala: nainštalovaná verzia je podpísaná iným kľúčom. Najprv ju odinštalujte</string>

@@ -118,7 +118,6 @@
     <string name="crop_thumb_summary">Исеците сличицу у квадрат за преузимања аудио снимака</string>
     <string name="new_cookie">Нови колачић</string>
     <string name="network_error">Мрежна грешка</string>
-    <string name="source_code">Изворни кôд</string>
     <string name="cookies">Колачићи</string>
     <string name="light">Светла</string>
     <string name="save_subs_desc">Сачувајте фајл титла</string>
@@ -152,7 +151,6 @@
     <string name="format_id">ID формата</string>
     <string name="move_temporary_files_summary">Преместите кеширане фајлове у фолдер за преузимања</string>
     <string name="subtitle_languages">Језици титла</string>
-    <string name="help_translate">Помози у превођењу</string>
     <string name="sort_by">Сортирање</string>
     <string name="enable_mtime_summary">Подесите HTTP Last-Modified заглавље као време последње измене</string>
     <string name="link_copied_to_clipboard">Линк је копиран у привремену меморију</string>
@@ -218,7 +216,6 @@
     <string name="please_wait">Молимо, сачекајте</string>
     <string name="remove_results">Очисти резултате</string>
     <string name="error_restarting_download">Грешка при покушају рестартовања преузимања</string>
-    <string name="help_translate_summary">Преведите ову апликацију на свој језик користећи Weblate</string>
     <string name="remove_search_history">Очисти историју претраге</string>
     <string name="adjust_templates">Прилагођавање шаблона</string>
     <string name="confirm_terminate">Зауставља сва преузимања и принудно затвара апликацију</string>
@@ -265,7 +262,6 @@
     <string name="api_key_summary">Препоруке видео снимака с YouTube API-ја</string>
     <string name="download_now">Преузми сада</string>
     <string name="update_formats_summary">Прикупљање формата чим се појави картица за преузимање</string>
-    <string name="security">Безбедност</string>
     <string name="finished_download_notification_channel_name">Завршена преузимања</string>
     <string name="preferred_home_screen">Преферирани почетни екран</string>
     <string name="cache_cleared">Привремени фајлови су очишћени</string>
@@ -319,7 +315,6 @@
     <string name="buffer_size_summary">Величина бафера преузимања, нпр. 1024 или 16К (подразумевано је 1024)</string>
     <string name="buffer_size">Величина бафера</string>
     <string name="preferred_audio_language">Преферирани језик аудио снимка</string>
-    <string name="changelog">Евиденција промена</string>
     <string name="app">Апликација</string>
     <string name="source">Извор</string>
     <string name="cut_unavailable_please_update_item">Морате да ажурирате податке о предмету да бисте могли да користите функцију сечења</string>

@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">تلميح يساعدك وأنت تنزل التحديثات</string>
     <string name="update_ytdl">حدث yt-dlp لآخر اصدار</string>
     <string name="about">حول</string>
-    <string name="source_code">مصدر تاع الكود</string>
     <string name="search_hint">أبحث ولا دخل الرابط (URL)</string>
     <string name="failed_download">فشل تنزيل الملف</string>
     <string name="download_notification_channel_name">تنزيل الملفات</string>
@@ -159,8 +158,6 @@
     <string name="clear_errored">مسح التحميلات الفاشلة</string>
     <string name="split_by_chapters">التقسيم حسب الفصول</string>
     <string name="items_imported">تم استيراد العناصر</string>
-    <string name="help_translate">عاون في الترجمة</string>
-    <string name="help_translate_summary">ترجم هذا التطبيق للغة تاعك باستخدام Weblate</string>
     <string name="restart">إعادة التشغيل</string>
     <string name="download_rescheduled_to">تمت إعادة جدولة التحميل إلى:</string>
     <string name="file_size">حجم الملف</string>
@@ -312,7 +309,6 @@
     <string name="remember_download_type_summary">خير نوع التنزيل اللي تفتح آخر مرة للعنصر الحالي</string>
     <string name="user_agent_header">مقدم User-Agent</string>
     <string name="length">الطول</string>
-    <string name="security">الأمان</string>
     <string name="license">الترخيص</string>
     <string name="download_already_exists_summary">مزلت تحوس تنزل ؟</string>
     <string name="schedule">جدولة</string>
@@ -323,7 +319,6 @@
     <string name="buffer_size">حجم المخزن المؤقت</string>
     <string name="buffer_size_summary">حجم تاع مخزن التنزيل المؤقت، كيما 1024 ولا 16K (الافتراضي هو 1024)</string>
     <string name="preferred_audio_language">لغة الصوت المفضلة</string>
-    <string name="changelog">سجل التغييرات</string>
     <string name="source">المصدر</string>
     <string name="app">التطبيق</string>
     <string name="cut_unavailable_please_update_item">لازم تحدث بيانات العنصر باش تقدر تخدم بميزة القص</string>
@@ -580,7 +575,7 @@
         <item quantity="one">كل 0 دقيقة</item>
         <item quantity="other">كل دقيقة</item>
     </plurals>
-    <string name="bgutils_info">مزوّد رمز إثبات المصدر (POT) تاع أداة yt-dlp.\nكي تديرله تفعيل، تطبيق YTDLnis يستضيف خادم تاع HTTP اللي يولّد رمز POT، ويثبّت الإضافة لي المرتبطة اللي تستخدمها yt-dlp.</string>
+    <string name="bgutils_info">مزوّد رمز إثبات المصدر (POT) تاع أداة yt-dlp.\nكي تديرله تفعيل، تطبيق Pelican يستضيف خادم تاع HTTP اللي يولّد رمز POT، ويثبّت الإضافة لي المرتبطة اللي تستخدمها yt-dlp.</string>
     <string name="bgutils_pot_generation_script">السكربت تاع التوليد</string>
     <string name="bgutils_pot_generation_server">خادم الـHTTP</string>
     <string name="bgutils_pot_generation_script_summary">كل استدعاء تديره بـyt-dlp راه يتحمّل عبء تاع إنشاء عملية جديدة لبيئة تشغيل JavaScript باش ينفذ السكربت. مش مستحسن استخدام هاذي الطريقة في الحالات تاع الاستخدام العالي التزامن.</string>
@@ -596,7 +591,7 @@
     <string name="burn_subs">دمج الترجمة</string>
     <string name="check_clipboard_home_summary">كشف تلقائيا الروابط في الحافظة في الشاشة الرئيسية</string>
     <string name="check_clipboard_home">تحقق من الحافظة في الشاشة الرئيسية</string>
-    <string name="packages_description">الحزم هي تطبيقات مساعدة يستخدمها YTDLnis لدعم أوامر yt-dlp. تأتي بعض هذه الحزم مدمجة بالفعل مع التطبيق، ولكن يمكنك تثبيت إصدارات أحدث يتم إصدارها دون الحاجة إلى تحديث التطبيق نفسه؛ حيث تحل ملفات APK المثبتة هذه محل الإصدار المدمج الذي يستخدمه التطبيق.</string>
+    <string name="packages_description">الحزم هي تطبيقات مساعدة يستخدمها Pelican لدعم أوامر yt-dlp. تأتي بعض هذه الحزم مدمجة بالفعل مع التطبيق، ولكن يمكنك تثبيت إصدارات أحدث يتم إصدارها دون الحاجة إلى تحديث التطبيق نفسه؛ حيث تحل ملفات APK المثبتة هذه محل الإصدار المدمج الذي يستخدمه التطبيق.</string>
     <string name="bgutils_pot_generation_script_info">لاستخدام مزود BgUtils POT، يحتاج التطبيق إلى تحميل المستودع Brainicism/bgutil-ytdlp-pot-provider من GitHub وبدء عملية التثبيت. قد تستغرق هذه العملية بعض الوقت؛ هل تود المتابعة الآن؟</string>
     <string name="search_results">نتائج البحث</string>
     <string name="clear_info_json">مسح الملفات تاع infojson</string>

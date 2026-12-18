@@ -13,7 +13,6 @@
     <string name="updating">ଅଦ୍ୟତନ</string>
     <string name="update_ytdl">Yt-dlp ର ନୂତନ ସଂସ୍କରଣ ସଂସ୍ଥାପନ କରନ୍ତୁ</string>
     <string name="about">ବିଷୟରେ</string>
-    <string name="source_code">ଉତ୍ସ କୋଡ୍</string>
     <string name="search_hint">URL ସନ୍ଧାନ କିମ୍ବା ସନ୍ନିବେଶ କରନ୍ତୁ</string>
     <string name="download_notification_channel_name">ଫାଇଲ୍ ଡାଉନଲୋଡ୍</string>
     <string name="download_notification_channel_description">ଅଡିଓ ଏବଂ ଭିଡିଓ ଫାଇଲ୍ ଡାଉନଲୋଡ୍ କରିବାର ଅଗ୍ରଗତି ଦର୍ଶାଉଥିବା ବିଜ୍ଞପ୍ତି</string>

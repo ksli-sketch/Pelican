@@ -20,7 +20,6 @@
     <string name="ytdl_update_hint">Tips berguna saat mengunduh pembaruan</string>
     <string name="video_directory">Folder video</string>
     <string name="update_ytdl">Perbarui yt-dlp ke versi baru</string>
-    <string name="source_code">Kode sumber</string>
     <string name="search_hint">Telusuri atau sisipkan URL</string>
     <string name="ytld_update_success">Versi baru yt-dlp telah dipasang</string>
     <string name="ytdl_already_updating">Memasang versi baru yt-dlp</string>
@@ -156,8 +155,6 @@
     <string name="clear_errored">Kosongkan yang galat</string>
     <string name="split_by_chapters">Pisahkan per babak</string>
     <string name="items_imported">Butir diimpor</string>
-    <string name="help_translate">Bantu Terjemahkan</string>
-    <string name="help_translate_summary">Terjemahkan aplikasi ini ke dalam bahasamu menggunakan Weblate</string>
     <string name="restart">Mulai Ulang</string>
     <string name="download_rescheduled_to">Unduhan dijadwalkan ulang pada:</string>
     <string name="file_size">Ukuran berkas</string>
@@ -310,7 +307,6 @@
     <string name="modify_download_card">Modifikasi kartu unduhan</string>
     <string name="errored_download_notification_channel_description">Notifikasi unduhan yang cacat</string>
     <string name="loading">Memuat</string>
-    <string name="security">Keamanan</string>
     <string name="ytdl_source">Sumber yt-dlp</string>
     <string name="remember_download_type">Ingat jenis unduhan</string>
     <string name="remember_download_type_summary">Pilih jenis unduhan yang terakhir kali dibuka untuk butir saat ini</string>
@@ -341,7 +337,6 @@
     <string name="confirm_delete_sources_desc">Hapus semua sumber, secara permanen</string>
     <string name="day">Hari</string>
     <string name="not_deleted">Tidak dihapus</string>
-    <string name="changelog">Log Perubahan</string>
     <string name="source">Sumber</string>
     <string name="app">Aplikasi</string>
     <string name="changed_path_for_everyone_to">Jalur pengunduhan bagi setiap butir diganti menjadi:</string>
@@ -573,7 +568,7 @@
     <plurals name="every_months">
         <item quantity="other">Setiap %d bulan</item>
     </plurals>
-    <string name="bgutils_info">Penyedia token bukti asal (POT) untuk yt-dlp.\nSaat fitur ini diaktifkan, YTDLnis menjalankan server HTTP yang menghasilkan POT serta menginstal plugin terkait yang digunakan oleh yt-dlp.</string>
+    <string name="bgutils_info">Penyedia token bukti asal (POT) untuk yt-dlp.\nSaat fitur ini diaktifkan, Pelican menjalankan server HTTP yang menghasilkan POT serta menginstal plugin terkait yang digunakan oleh yt-dlp.</string>
     <string name="bgutils_pot_generation_script">Skrip pembuatan</string>
     <string name="bgutils_pot_generation_server">Server HTTP</string>
     <string name="bgutils_pot_generation_script_summary">Setiap panggilan yt-dlp menimbulkan overhead berupa pembuatan proses runtime js baru untuk menjalankan skrip. Metode ini tidak disarankan untuk penggunaan dengan konkurensi tinggi.</string>
@@ -586,7 +581,7 @@
     <string name="notset">Belum disetel</string>
     <string name="external">Eksternal</string>
     <string name="exit">Keluar</string>
-    <string name="packages_description">Paket adalah aplikasi pendukung yang digunakan YTDLnis untuk membantu menjalankan perintah yt-dlp. Beberapa paket sudah disertakan di dalamnya, namun Anda dapat menginstal versi terbaru yang dirilis tanpa perlu memperbarui aplikasi itu sendiri. Paket APK yang diinstal akan menggantikan versi bawaan yang digunakan oleh aplikasi tersebut.</string>
+    <string name="packages_description">Paket adalah aplikasi pendukung yang digunakan Pelican untuk membantu menjalankan perintah yt-dlp. Beberapa paket sudah disertakan di dalamnya, namun Anda dapat menginstal versi terbaru yang dirilis tanpa perlu memperbarui aplikasi itu sendiri. Paket APK yang diinstal akan menggantikan versi bawaan yang digunakan oleh aplikasi tersebut.</string>
     <string name="bgutils_pot_generation_script_info">Untuk menggunakan BgUtils POT Provider, aplikasi perlu mengunduh repositori Brainicism/bgutil-ytdlp-pot-provider dari GitHub dan memulai instalasi. Proses ini mungkin memakan waktu cukup lama. Lanjutkan sekarang?</string>
     <string name="burn_subs">Bubuhkan takarir (subtitle)</string>
     <string name="check_clipboard_home_summary">Deteksi URL secara otomatis di papan klip pada layar beranda</string>
@@ -640,15 +635,12 @@
     <string name="merge_cuts">Gabungkan potongan-potongan tersebut menjadi satu berkas</string>
     <string name="write_ytdlp_terminal">Tulis yt-dlp di terminal secara otomatis</string>
     <string name="clear">Kosongkan</string>
-    <string name="welcome_title">Selamat datang di YTDLnis</string>
+    <string name="welcome_title">Selamat datang di Pelican</string>
     <string name="welcome_subtitle">Unduh video dan audio menggunakan yt-dlp. Mari kita siapkan beberapa hal terlebih dulu.</string>
     <string name="welcome_get_started">Memulai</string>
     <string name="welcome_restore_backup">Pulihkan dari cadangan</string>
     <string name="welcome_restore_failed">Cadangan ini tidak bisa dipulihkan</string>
     <string name="welcome_restoring">Memulihkan cadangan…</string>
-    <string name="welcome_guide_title">Baca panduannya</string>
-    <string name="welcome_guide_summary">Panduan ini mencakup segala hal tentang aplikasi, pengunduhan, templat perintah, dan perbaikan masalah umum. Kamu bisa membukanya kapan saja dari situs web.</string>
-    <string name="welcome_open_guide">Buka panduan</string>
     <string name="welcome_permissions_title">Perizinan</string>
     <string name="welcome_perm_storage">Akses penyimpanan</string>
     <string name="welcome_perm_storage_summary">Diperlukan untuk menyimpan unduhan kamu ke perangkat.</string>
@@ -662,7 +654,7 @@
     <string name="welcome_allowed">Diizinkan</string>
     <string name="welcome_required">Diperlukan</string>
     <string name="welcome_updates_title">Pembaruan</string>
-    <string name="welcome_updates_summary">Pilih cara YTDLnis agar versinya tetap yang terbaru.</string>
+    <string name="welcome_updates_summary">Pilih cara Pelican agar versinya tetap yang terbaru.</string>
     <string name="welcome_next">Berikutnya</string>
     <string name="welcome_finish">Selesai</string>
     <string name="lyrics">Lirik</string>
@@ -684,7 +676,7 @@
     <string name="welcome_perm_folders_summary">Cadanganmu menggunakan folder-folder ini, tetapi aplikasi kehilangan akses ke sana. Izinkan kembali akses ke setiap folder, atau pilih folder lain untuk digunakan sebagai gantinya.</string>
     <string name="crop_unsupported">Fitur pemangkasan tidak tersedia untuk butir ini</string>
     <string name="internal_plugin_ffmpeg_preset_summary">Prasetel yang digunakan FFmpeg untuk pengaya internal seperti pembubuhan takarir (subtitle), dll. Menyesuaikan preferensi ini akan memengaruhi ukuran berkas di akhir!</string>
-    <string name="welcome_permissions_summary">YTDLnis bekerja paling baik dengan ini. Kamu bisa mengubahnya nanti di setelan.</string>
+    <string name="welcome_permissions_summary">Pelican bekerja paling baik dengan ini. Kamu bisa mengubahnya nanti di setelan.</string>
     <plurals name="queue_items">
         <item quantity="other">%d butir</item>
     </plurals>
@@ -736,7 +728,7 @@
     <string name="installer_system_unavailable">Tidak tersedia pada build ini. Pilih Shizuku atau aplikasi pemasang di bawah ini</string>
     <string name="installer_shizuku_description">Menjalankan pemasangan di latar belakang melalui Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku tidak berjalan. Mulai terlebih dulu</string>
-    <string name="allow_install_unknown_apps">Perbolehkan YTDLnis untuk memasang aplikasi, lalu coba lagi</string>
+    <string name="allow_install_unknown_apps">Perbolehkan Pelican untuk memasang aplikasi, lalu coba lagi</string>
     <string name="install_cancelled">Pemasangan dibatalkan</string>
     <string name="install_failed_code">Pemasangan gagal (kode %1$s)</string>
     <string name="install_failed_incompatible">Pemasangan gagal: versi yang terpasang ditandatangani dengan kunci yang berbeda. Hapus pemasangan terlebih dulu</string>

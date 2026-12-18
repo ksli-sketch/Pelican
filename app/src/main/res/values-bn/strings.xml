@@ -11,7 +11,6 @@
     <string name="music_directory">অডিও ফোল্ডার</string>
     <string name="video_directory">ভিডিও ফোল্ডার</string>
     <string name="updating">আপডেট করা হচ্ছে</string>
-    <string name="source_code">সোর্স কোড</string>
     <string name="failed_download">ফাইল ডাউনলোড করা যায়নি</string>
     <string name="download_notification_channel_name">ফাইল ডাউনলোড</string>
     <string name="download_notification_channel_description">অডিও এবং ভিডিও ফাইল ডাউনলোডের অগ্রগতি দেখানোর বিজ্ঞপ্তি</string>
@@ -115,7 +114,6 @@
     <string name="download_rescheduled_to">ডাউনলোড সূচি পুনঃনির্ধারিত হলো:</string>
     <string name="access_all_directories_summary">ডিফল্টরূপে সীমাবদ্ধ ডিরেক্টরিগুলিতে অ্যাপটিকে ডাউনলোড করতে দিন</string>
     <string name="split_by_chapters">চ্যাপ্টার দ্বারা ভাগ করুন</string>
-    <string name="help_translate_summary">Weblate ব্যবহার করে আপনার ভাষায় এই অ্যাপটি অনুবাদ করুন</string>
     <string name="restart">আবার শুরু করুন</string>
     <string name="clear_temporary_files_summary">ক্র্যাশ/ত্রুটি/বাতিল করা ডাউনলোড থেকে ক্যাশে ফাইল মুছুন</string>
     <string name="link_you_copied">আপনার কপি করা লিঙ্ক</string>
@@ -163,7 +161,6 @@
     <string name="clear_cancelled">বাতিলগুলো ক্লিয়ার করুন</string>
     <string name="clear_errored">ত্রুটিপূর্ণগুলো ক্লিয়ার করুন</string>
     <string name="items_imported">আইটেম ইমপোর্ট করা হয়েছে</string>
-    <string name="help_translate">অনুবাদে সহায়তা করুন</string>
     <string name="clear_temporary_files">অস্থায়ী ফাইল সাফ করুন</string>
     <string name="cache_cleared">অস্থায়ী ফাইল সাফ করা হয়েছে</string>
     <string name="downloads_running_try_later">ডাউনলোডটি চলছে। পরে আবার চেষ্টা করুন</string>
@@ -334,7 +331,6 @@
     <string name="move_top">উপরে উঠান</string>
     <string name="subtitles">সাবটাইটেল সমুহ</string>
     <string name="license">লাইসেন্স</string>
-    <string name="security">নিরাপত্তা</string>
     <string name="ytdl_source">yt-dlp উৎস</string>
     <string name="loading">লোড হচ্ছে</string>
     <string name="ytdlp_watch_later">YT-DLP ইউটিউব \'পরে দেখুন\' (কুকিজ প্রয়োজন)</string>
@@ -360,7 +356,6 @@
     <string name="buffer_size">বাফারের সাইজ</string>
     <string name="buffer_size_summary">ডাউনলোড বাফারের সাইজ, যেমন ১০২৪ অথবা ১৬কে (সয়ংক্রিয় ১০২৪)</string>
     <string name="preferred_audio_language">পছন্দের অডিও ভাষা</string>
-    <string name="changelog">পরিবর্তন</string>
     <string name="source">উৎস</string>
     <string name="app">অ্যাপ</string>
     <string name="optional">অতিরিক্ত</string>

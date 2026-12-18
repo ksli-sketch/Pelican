@@ -11,7 +11,6 @@
     <string name="music_directory">Glazbena mapa</string>
     <string name="home">Home</string>
     <string name="about">O</string>
-    <string name="source_code">Izvorni kod</string>
     <string name="search_hint">Pretraži ili umetni URL</string>
     <string name="failed_download">Preuzimanje datoteke nije uspjelo</string>
     <string name="ytdl_updating_started">Preuzimanje nove verzije</string>

@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">Kidokezo muhimu wakati wa kudownload updates</string>
     <string name="update_ytdl">Update yt-dl kwenda toleo jipya</string>
     <string name="about">Kuhusu</string>
-    <string name="source_code">Source code</string>
     <string name="search_hint">Tafuta au ingiza URL</string>
     <string name="failed_download">Imeshindwa kudownload faili</string>
     <string name="download_notification_channel_name">Upakuaji wa faili</string>

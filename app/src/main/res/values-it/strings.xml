@@ -89,7 +89,6 @@
     <string name="sponsorblock_previews">Anteprime</string>
     <string name="sponsorblock_fillers">Riempitivi</string>
     <string name="sponsorblock_reminders">Promemoria di abbonamento</string>
-    <string name="source_code">Codice sorgente</string>
     <string name="sponsorblock_sponsors">Sponsor</string>
     <string name="author">Autore</string>
     <string name="download">Download</string>
@@ -113,7 +112,6 @@
     <string name="preferred_download_type">Tipo di download preferito</string>
     <string name="shortcuts_desc">Utilizza i comandi di uso comune per creare modelli</string>
     <string name="selected">Selezionato</string>
-    <string name="help_translate">Aiuta a tradurre</string>
     <string name="restart">Riavvia</string>
     <string name="link_you_copied">Link che hai copiato</string>
     <string name="orange">Arancione</string>
@@ -167,7 +165,6 @@
     <string name="clear_errored">Cancella errati</string>
     <string name="split_by_chapters">Dividi per capitoli</string>
     <string name="items_imported">Elementi Importati</string>
-    <string name="help_translate_summary">Traduci questa app nella tua lingua usando Weblate</string>
     <string name="adjust_templates">Modifica template</string>
     <string name="adjust_video">Regola il video</string>
     <string name="freespace">Spazio libero</string>
@@ -296,7 +293,6 @@
     <string name="auto_update_ytdlp">Aggiornamento automatico yt-dlp</string>
     <string name="use_sponsorblock">Usa SponsorBlock</string>
     <string name="search_command_hint">Cerca dai comandi</string>
-    <string name="changelog">Changelog</string>
     <string name="source">Fonte</string>
     <string name="app">App</string>
     <string name="auto">Auto</string>
@@ -312,7 +308,6 @@
     <string name="sponsorblock_api_url">URL API SponsorBlock</string>
     <string name="user_agent_header">Intestazione User-Agent</string>
     <string name="length">Lunghezza</string>
-    <string name="security">Sicurezza</string>
     <string name="license">Licenza</string>
     <string name="download_already_exists_summary">Vuoi ancora scaricare?</string>
     <string name="schedule">Pianifica</string>
@@ -594,8 +589,8 @@
     </plurals>
     <string name="unskip_ignored_desc">Scarica gli upload esistenti che la prima esecuzione ha saltato</string>
     <string name="observe_runs_chip">%d esecuzioni</string>
-    <string name="bgutils_info">Un token di prova-di-origine (proof-of origin, POT) del fornitore di yt-dlp.\nCon questo abilitato, YTDlnis ospita il server HTTP che genera il POT e jnstalla i plugin rilevanti che yt-dlp usa.</string>
-    <string name="packages_description">I pacchetti sono applicazioni d\'aiuto che YTDlnis usa per aiutare con i comandi yt-dlp. Alcuni di quelli sono per installati, ma puoi installare nuove versioni che sono pubblicate senza bisogno di aggiornare l\'app. L\'apk installato rimpiazza la versione preinstallata che l\'app usa.</string>
+    <string name="bgutils_info">Un token di prova-di-origine (proof-of origin, POT) del fornitore di yt-dlp.\nCon questo abilitato, Pelican ospita il server HTTP che genera il POT e jnstalla i plugin rilevanti che yt-dlp usa.</string>
+    <string name="packages_description">I pacchetti sono applicazioni d\'aiuto che Pelican usa per aiutare con i comandi yt-dlp. Alcuni di quelli sono per installati, ma puoi installare nuove versioni che sono pubblicate senza bisogno di aggiornare l\'app. L\'apk installato rimpiazza la versione preinstallata che l\'app usa.</string>
     <string name="bgutils_pot_generation_script_summary">Ogni chiamata yt-dlp comporta il sovraccarico dovuto alla creazione di un nuovo processo runtime js per eseguire la script. Questo metodo non è raccomandato per usagio ad alta concorrenza.</string>
     <string name="bgutils_pot_generation_script_info">Per usare il POT Procider BgUtils, l\'apl deve essere scaricata dal repo da github Brainicism/bgutil-ytdlp-pot-provider e iniziare l\'installazione. Questo ci potrebbe mettere un po\' per finire. Procedere ora?</string>
     <string name="burn_subs">Masterizza sottotitoli</string>
@@ -651,15 +646,12 @@
     <string name="merge_cuts">Unisci i tagli in un file</string>
     <string name="write_ytdlp_terminal">Scrivi automaticamente yt-dlp nel terminale</string>
     <string name="clear">Cancella</string>
-    <string name="welcome_title">Benvenuto su YTDLnis</string>
+    <string name="welcome_title">Benvenuto su Pelican</string>
     <string name="welcome_subtitle">Scarica video e audio utilizzando yt-dlp. Prima configuriamo alcune cose.</string>
     <string name="welcome_get_started">Inizia</string>
     <string name="welcome_restore_backup">Ripristina da backup</string>
     <string name="welcome_restore_failed">Impossibile ripristinare questo backup</string>
     <string name="welcome_restoring">Ripristino backup…</string>
-    <string name="welcome_guide_title">Leggi la guida</string>
-    <string name="welcome_guide_summary">La guida spiega tutto sull\'app, i download, i modelli di comando e come risolvere i problemi più comuni. Puoi aprirla in qualsiasi momento dal sito web.</string>
-    <string name="welcome_open_guide">Apri guida</string>
     <string name="welcome_permissions_title">Autorizzazioni</string>
     <string name="welcome_perm_storage">Accesso all\'archiviazione</string>
     <string name="welcome_perm_storage_summary">Necessario per salvare i download nel dispositivo.</string>
@@ -701,11 +693,11 @@
     <string name="update_checked_ago">Controllato %1$s</string>
     <string name="update_checked_just_now">Controllato proprio ora</string>
     <string name="update_not_checked_yet">Non ancora controllato</string>
-    <string name="welcome_permissions_summary">YTDLnis funziona meglio con queste autorizzazioni. Puoi modificarli successivamente nelle impostazioni.</string>
+    <string name="welcome_permissions_summary">Pelican funziona meglio con queste autorizzazioni. Puoi modificarli successivamente nelle impostazioni.</string>
     <string name="welcome_perm_folders_header">Cartelle ripristinate</string>
     <string name="optional">Facoltativo</string>
     <string name="welcome_perm_folders_summary">I tuoi backup utilizzano queste cartelle, ma l\'app non ne ha più accesso. Consenti nuovamente l\'accesso, o scegli una cartella diversa da utilizzare.</string>
-    <string name="welcome_updates_summary">Scegli come aggiornare YTDLnis.</string>
+    <string name="welcome_updates_summary">Scegli come aggiornare Pelican.</string>
     <string name="lyrics_offset">Offset</string>
     <string name="save_lrc_file_summary">Salva i testi sincronizzati come file .lrc nella stessa cartella dei brani scaricati</string>
     <string name="crop_unsupported">Il ritaglio non è disponibile per questo elemento</string>
@@ -754,7 +746,7 @@
     <string name="installer_system_unavailable">Non disponibile in questa versione. Scegli Shizuku o un\'app di installazione qui sotto</string>
     <string name="installer_shizuku_description">Installa in background tramite Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku non è in esecuzione. Prima avvialo</string>
-    <string name="allow_install_unknown_apps">Consenti a YTDLnis di installare app, poi riprova</string>
+    <string name="allow_install_unknown_apps">Consenti a Pelican di installare app, poi riprova</string>
     <string name="install_cancelled">Installazione annullata</string>
     <string name="install_failed_code">Installazione non riuscita (codice %1$s)</string>
     <string name="install_failed_incompatible">Installaazione non riuscita: la versione installata è firmata con una chiave diversa. Prima disinstallala</string>

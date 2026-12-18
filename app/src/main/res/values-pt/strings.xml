@@ -30,7 +30,6 @@
     <string name="ytdl_update_hint">Dica útil ao baixar atualizações</string>
     <string name="update_ytdl">Atualizar yt-dlp para a nova versão</string>
     <string name="about">Sobre</string>
-    <string name="source_code">Código fonte</string>
     <string name="no_results">Nenhum resultado</string>
     <string name="more">Mais</string>
     <string name="update_app">Buscar atualizações</string>
@@ -89,7 +88,6 @@
     <string name="new_template">Novo modelo</string>
     <string name="edit_selected">Editar selecionado</string>
     <string name="adjust_video">Ajustar vídeo</string>
-    <string name="help_translate_summary">Traduza este aplicativo para o seu idioma usando o Weblate</string>
     <string name="please_wait">Aguarde</string>
     <string name="error_updating_formats">Erro ao atualizar formatos!</string>
     <string name="export_from_clipboard">Exportar para a área de transferência</string>
@@ -144,7 +142,6 @@
     <string name="redownload">Baixar novamente</string>
     <string name="clear_errored">Limpar downloads com falhas</string>
     <string name="split_by_chapters">Dividir por capítulos</string>
-    <string name="help_translate">Ajude a traduzir</string>
     <string name="download_rescheduled_to">Download reagendado para:</string>
     <string name="clear_temporary_files">Limpar arquivos temporários</string>
     <string name="Theme">Tema</string>
@@ -309,7 +306,6 @@
     <string name="license">Licença</string>
     <string name="download_already_exists_summary">Você ainda quer fazer o download?</string>
     <string name="modify_download_card">Modificar página de download</string>
-    <string name="security">Segurança</string>
     <string name="length">Comprimento</string>
     <string name="export_file">Exportar ficheiro</string>
     <string name="ignore">Ignorar</string>
@@ -319,7 +315,6 @@
     <string name="buffer_size_summary">Tamanho do buffer para downloads, ex. 1024 ou 16K (o padrão é 1024)</string>
     <string name="buffer_size">Tamanho do buffer</string>
     <string name="preferred_audio_language">Idioma de áudio preferido</string>
-    <string name="changelog">Histórico de atualização</string>
     <string name="app">Aplicativo</string>
     <string name="source">Origem</string>
     <string name="cut_unavailable_please_update_item">É necessário atualizar os dados do item para poder utilizar a função de corte</string>

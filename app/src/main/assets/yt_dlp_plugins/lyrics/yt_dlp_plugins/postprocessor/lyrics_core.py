@@ -264,8 +264,7 @@ class Provider:
 class LrcLib(Provider):
     name = 'lrclib'
     API = 'https://lrclib.net/api'
-    HEADERS = {'User-Agent': 'YTDLnis (https://github.com/deniscerri/ytdlnis)',
-               'Lrclib-App-Id': 'DzQSE74gVl7mtIo7csJ2ZkJhZXvr-8v3ilv7k9SB6SM'}
+    HEADERS = {'User-Agent': 'Pelican'}
 
     def _get(self, path, params=None):
         return self.http.json(f'{self.API}/{path}', params, headers=self.HEADERS)
@@ -307,7 +306,7 @@ class LrcRed(Provider):
     the app with a contact, and for lrc.red to be credited wherever its lyrics are shown."""
     name = 'lrcred'
     API = 'https://lrc.red'
-    HEADERS = {'User-Agent': 'YTDLnis (https://github.com/deniscerri/ytdlnis)'}
+    HEADERS = {'User-Agent': 'Pelican'}
 
     def _result(self, o):
         return result(self.name, o.get('isrc'), o.get('title'), o.get('artist'), o.get('album'), o.get('duration'),

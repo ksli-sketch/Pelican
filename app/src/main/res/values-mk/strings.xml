@@ -10,7 +10,6 @@
     <string name="video_directory">Видео папка</string>
     <string name="updating">Апдејт</string>
     <string name="about">За</string>
-    <string name="source_code">Изворен код</string>
     <string name="search_hint">Барај или вметни УРЛ</string>
     <string name="failed_download">Можно е да не се симне фајлот</string>
     <string name="download_notification_channel_name">Симнати фајлови</string>

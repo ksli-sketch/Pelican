@@ -9,7 +9,6 @@
     <string name="video_directory">Folder wideo</string>
     <string name="updating">Aktualizowanie</string>
     <string name="update_ytdl">Zaktualizuj yt-dlp do najnowszej wersji</string>
-    <string name="source_code">Kod źródłowy</string>
     <string name="search_hint">Szukaj lub wstaw URL</string>
     <string name="Remove">Usuń</string>
     <string name="api_key_summary">Rekomendacje wideo z interfejsu API YouTube</string>
@@ -131,7 +130,6 @@
     <string name="select">Wybierz</string>
     <string name="items_imported">Zaimportowane elementy</string>
     <string name="clear_cancelled">Wyczyść anulowane</string>
-    <string name="help_translate">Pomóż w tłumaczeniu</string>
     <string name="cache_cleared">Wyczyszczono pliki tymczasowe</string>
     <string name="kill_app">Zakończ działanie aplikacji</string>
     <string name="suggested">Sugerowane</string>
@@ -239,7 +237,6 @@
     <string name="retries">Ponowne próby</string>
     <string name="fragment_retries">Ponowne próby fragmentu</string>
     <string name="format_order">Kolejność formatów</string>
-    <string name="help_translate_summary">Przetłumacz tę aplikację na swój język za pomocą Weblate</string>
     <string name="restart">Uruchom ponownie</string>
     <string name="ytdl_version">Wersja yt-dlp</string>
     <string name="move_temporary_files">Przenieś pliki tymczasowe</string>
@@ -309,7 +306,6 @@
     <string name="license">Licencja</string>
     <string name="download_already_exists_summary">Czy nadal chcesz pobrać\?</string>
     <string name="modify_download_card">Zmodyfikuj kartę pobierania</string>
-    <string name="security">Bezpieczeństwo</string>
     <string name="remember_download_type">Zapamiętaj typ pobierania</string>
     <string name="remember_download_type_summary">Wybierz ostatnio otwarty typ pobierania dla bieżącego elementu</string>
     <string name="length">Długość</string>
@@ -319,7 +315,6 @@
     <string name="ytdl_source">Źródło yt-dlp</string>
     <string name="buffer_size">Rozmiar bufora</string>
     <string name="preferred_audio_language">Preferowany język dźwięku</string>
-    <string name="changelog">Dziennik zmian</string>
     <string name="source">Źródło</string>
     <string name="app">Aplikacja</string>
     <string name="changed_path_for_everyone_to">Zmieniono ścieżkę pobierania każdego elementu na:</string>

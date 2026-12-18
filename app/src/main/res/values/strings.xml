@@ -16,7 +16,6 @@
     <string name="ytdl_update_hint">Useful tip while downloading updates</string>
     <string name="update_ytdl">Update yt-dlp to the new version</string>
     <string name="about">About</string>
-    <string name="source_code">Source code</string>
     <string name="search_hint">Search or insert URL</string>
     <string name="failed_download">Could not download file</string>
     <string name="download_notification_channel_name">File downloads</string>
@@ -78,7 +77,7 @@
     <string name="remove_duplicates">Remove duplicates</string>
     <string name="sort_by">Sorting</string>
     <item type="id" name="cancelDownload"/>
-    <string name="trendingPlaylist" translatable="false">ytdlnis-TRENDING</string>
+    <string name="trendingPlaylist" translatable="false">pelican-TRENDING</string>
     <string name="remove_downloading">Cancel downloads</string>
     <string name="incognito_summary">Download without adding to history</string>
     <string name="configure_download">Adjust download</string>
@@ -173,8 +172,6 @@
     <string name="clear_errored">Clear errored</string>
     <string name="split_by_chapters">Split by chapters</string>
     <string name="items_imported">Items imported</string>
-    <string name="help_translate">Help translate</string>
-    <string name="help_translate_summary">Translate this app on your language using Weblate</string>
     <string name="translators">Translators</string>
     <string name="translators_summary">People who helped translate this app on Weblate</string>
     <string name="translators_unavailable">The translators list is not available in this build. You can still see everyone who contributed on Weblate.</string>
@@ -336,7 +333,6 @@
     <string name="remember_download_type_summary">Select the last opened download type for the current item</string>
     <string name="user_agent_header">User-Agent header</string>
     <string name="length">Length</string>
-    <string name="security">Security</string>
     <string name="license">License</string>
     <string name="download_already_exists_summary">Do you still want to  download?</string>
     <string name="schedule">Schedule</string>
@@ -347,7 +343,6 @@
     <string name="buffer_size">Buffer size</string>
     <string name="buffer_size_summary">Size of download buffer, e.g. 1024 or 16K (default is 1024)</string>
     <string name="preferred_audio_language">Preferred audio language</string>
-    <string name="changelog">Changelog</string>
     <string name="source">Source</string>
     <string name="app">App</string>
     <string name="cut_unavailable_please_update_item">You need to update the item data in order to be able to use cut feature</string>
@@ -596,7 +591,7 @@
         <item quantity="one">Every minute</item>
         <item quantity="other">Every %d minutes</item>
     </plurals>
-    <string name="bgutils_info">A proof-of-origin token (POT) provider for yt-dlp.\nWith it enabled, YTDLnis hosts the HTTP server that generates the POT and installs the related plugin that yt-dlp uses.</string>
+    <string name="bgutils_info">A proof-of-origin token (POT) provider for yt-dlp.\nWith it enabled, Pelican hosts the HTTP server that generates the POT and installs the related plugin that yt-dlp uses.</string>
     <string name="webview_pot_provider">NewPipe WebView POT Provider</string>
     <string name="webview_pot_provider_info">Generates proof-of-origin tokens (POT) automatically whenever yt-dlp needs one, using the same WebView based generator as NewPipe.</string>
     <string name="bgutils_pot_generation_script">Generation script</string>
@@ -612,7 +607,7 @@
     <string name="installer_system_unavailable">Not available in this build. Pick Shizuku or an installer app below</string>
     <string name="installer_shizuku_description">Installs in the background through Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku is not running. Start it first</string>
-    <string name="allow_install_unknown_apps">Allow YTDLnis to install apps, then try again</string>
+    <string name="allow_install_unknown_apps">Allow Pelican to install apps, then try again</string>
     <string name="install_cancelled">Installation cancelled</string>
     <string name="install_failed_code">Install failed (code %1$s)</string>
     <string name="install_failed_incompatible">Install failed: the installed version is signed with a different key. Uninstall it first</string>
@@ -623,7 +618,7 @@
     <string name="notset">Not set</string>
     <string name="external">External</string>
     <string name="exit">Exit</string>
-    <string name="packages_description">Packages are helper applications YTDLnis uses to help with yt-dlp commands. Some of them are already bundled, but you can install newer versions that are published without the need to update the app. The installed apk\'s replace the bundled version that the app uses.</string>
+    <string name="packages_description">Packages are helper applications Pelican uses to help with yt-dlp commands. Some of them are already bundled, but you can install newer versions that are published without the need to update the app. The installed apk\'s replace the bundled version that the app uses.</string>
     <string name="bgutils_pot_generation_script_info">In order to use the BgUtils POT Provider, the app needs to download Brainicism/bgutil-ytdlp-pot-provider repo from github and initiate the installation. This might take a while to finish. Proceed now?</string>
     <string name="burn_subs">Burn subtitles</string>
     <string name="check_clipboard_home_summary">Automatically detect URLs in clipboard in the home screen</string>
@@ -692,17 +687,14 @@
     <string name="download_anyway">Download anyway</string>
     <string name="write_ytdlp_terminal">Auto write yt-dlp in terminal</string>
     <string name="clear">Clear</string>
-    <string name="welcome_title">Welcome to YTDLnis</string>
+    <string name="welcome_title">Welcome to Pelican</string>
     <string name="welcome_subtitle">Download video and audio using yt-dlp. Let\'s get a few things set up first.</string>
     <string name="welcome_get_started">Get started</string>
     <string name="welcome_restore_backup">Restore from backup</string>
     <string name="welcome_restore_failed">Could not restore this backup</string>
     <string name="welcome_restoring">Restoring backup…</string>
-    <string name="welcome_guide_title">Read the guide</string>
-    <string name="welcome_guide_summary">The guide covers everything about the app, downloading, command templates and fixing common problems. You can open it any time from the website.</string>
-    <string name="welcome_open_guide">Open guide</string>
     <string name="welcome_permissions_title">Permissions</string>
-    <string name="welcome_permissions_summary">YTDLnis works best with these. You can change them later in the settings.</string>
+    <string name="welcome_permissions_summary">Pelican works best with these. You can change them later in the settings.</string>
     <string name="welcome_perm_storage">Storage access</string>
     <string name="welcome_perm_storage_summary">Needed to save your downloads to the device.</string>
     <string name="welcome_perm_notifications">Notifications</string>
@@ -717,7 +709,7 @@
     <string name="welcome_perm_folders_header">Restored folders</string>
     <string name="welcome_perm_folders_summary">Your backup uses these folders, but the app lost access to them. Allow each one again, or pick a different folder to use instead.</string>
     <string name="welcome_updates_title">Updates</string>
-    <string name="welcome_updates_summary">Choose how YTDLnis stays up to date.</string>
+    <string name="welcome_updates_summary">Choose how Pelican stays up to date.</string>
     <string name="welcome_next">Next</string>
     <string name="welcome_finish">Finish</string>
     <string name="background">Background</string>

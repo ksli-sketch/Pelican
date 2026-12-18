@@ -43,7 +43,6 @@
     <string name="remove_all">Fjern alle</string>
     <string name="remove_results">Tøm resultater</string>
     <string name="settings">Innstillinger</string>
-    <string name="source_code">Kildekode</string>
     <string name="Remove">Fjern</string>
     <string name="download_all">Last ned alt</string>
     <string name="audio_format">Lydformat</string>
@@ -132,7 +131,6 @@
     <string name="clear_errored">Tøm feilaktige</string>
     <string name="shortcuts_desc">Bruk vanlige kommandoer til opprettelse av maler</string>
     <string name="freespace">Ledig plass</string>
-    <string name="help_translate_summary">Oversett programmet på Weblate</string>
     <string name="select_format">Velg format</string>
     <string name="sponsorblock_intro">Intro</string>
     <string name="sponsorblock_fillers">Fyllstoff</string>
@@ -163,7 +161,6 @@
     <string name="download_queue">Nedlastingskø</string>
     <string name="import_from_clipboard">Importer fra utklippstavle</string>
     <string name="export_from_clipboard">Eksporter til utklippstavle</string>
-    <string name="help_translate">Bistå oversettelsen</string>
     <string name="items_imported">Elementer importert</string>
     <string name="restart">Omstart</string>
     <string name="split_by_chapters">Del inn i kapitler</string>

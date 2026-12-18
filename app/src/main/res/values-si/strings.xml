@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">යාවත්කාලීන දත්ත බාගත කිරීම අතරතුර ප්‍රයෝජනවත් ඉඟියක්</string>
     <string name="update_ytdl">yt-dlp නවතම අනුවාදයට යාවත්කාලීන කරන්න</string>
     <string name="about">පිළිබඳව</string>
-    <string name="source_code">මූල කේතය</string>
     <string name="search_hint">සොයන්න හෝ URL එකක් ඇතුළත් කරන්න</string>
     <string name="failed_download">ගොනුව බාගත කිරීමට නොහැකි විය</string>
     <string name="download_notification_channel_name">ගොනු බාගත කිරීම්</string>

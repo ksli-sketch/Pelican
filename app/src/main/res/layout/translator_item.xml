@@ -20,12 +20,6 @@
             android:textColor="?attr/colorOnPrimaryContainer"
             android:textSize="16sp"
             android:textStyle="bold" />
-
-        <ImageView
-            android:id="@+id/avatar"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:contentDescription="@null" />
     </FrameLayout>
 
     <TextView

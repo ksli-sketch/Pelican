@@ -10,7 +10,6 @@
     <string name="directories">فۆڵدەرەکان</string>
     <string name="confirm_delete_history">دڵنیابوونەوە</string>
     <string name="search_hint">بگەڕێ یان بەستەر دابنێ</string>
-    <string name="source_code">کۆدی سەرچاوە</string>
     <string name="ok">باشە</string>
     <string name="remove_all">هەمووی لاببە</string>
     <string name="video_directory">فۆڵدەری ڤیدیۆ</string>
@@ -160,7 +159,6 @@
     <string name="misc">هەمەڕەنگ</string>
     <string name="save_subs">پاشەکەوتی ژێرنووس</string>
     <string name="update_formats_background">نوێکردنەوەی فۆرماتەکان لە پشت شاشە</string>
-    <string name="changelog">تۆماری گۆڕانکارییەکان</string>
     <string name="clear_temporary_files">پەڕگە کاتییەکان لاببە</string>
     <string name="search_suggestions_summary">پێشبینی گەڕان لەڕێگەی گوگڵەوە بەدەست بێنە</string>
     <string name="update_formats">فۆرماتەکان نوێبکەرەوە</string>
@@ -213,7 +211,6 @@
     <string name="format_id">فۆڕماتی ID</string>
     <string name="move_temporary_files_summary">فایلە خەزنکراوەکان بگوێزەرەوە بۆ فۆڵدەری داگرتنەکان</string>
     <string name="subtitle_languages">زمانی ژێرنووسەکان</string>
-    <string name="help_translate">یارمەتیدەر بە لە وەرگێڕانەکان</string>
     <string name="enable_mtime_summary">دانانی دوایین دەستکاریکراوی HTTP ڕێکبخە وەک دوایین کاتی دەستکاریکراو</string>
     <string name="errored_downloads">دابەزاندنی هەڵە</string>
     <string name="preferred_download_type_summary">تابی بنەڕەتی کارتی داگرتن دەکرێتەوە بۆ</string>
@@ -251,7 +248,6 @@
     <string name="red">سوور</string>
     <string name="download_queue">ڕیزی دابەزاندن</string>
     <string name="error_restarting_download">هەڵەیەک هەیە لە هەوڵدان بۆ دەستپێکردنەوەی داگرتن</string>
-    <string name="help_translate_summary">ئەم بەرنامەیە وەربگێڕە بۆسەر زمانەکەت لەڕێی وێبلەیتەوە</string>
     <string name="confirm_terminate">هەموو دابەزاندنەکان ڕادەگرێت و بە زۆر بەرنامەکە دادەخات</string>
     <string name="general">گشتی</string>
     <string name="errored">هەڵەی هەبوو</string>
@@ -284,7 +280,6 @@
     <string name="loading">بارکردن</string>
     <string name="download_now">ئێستا دایبگرە</string>
     <string name="update_formats_summary">فۆرماتەکان ڕابکێشە هەر کە کارتی دابەزاندن دەرکەوت</string>
-    <string name="security">ئاسایش</string>
     <string name="finished_download_notification_channel_name">داگرتنە تەواوبووەکان</string>
     <string name="buffer_size_summary">قەبارەی بافەری دابەزاندن، بۆ نموونە. 1024 یان 16K (بەپێی بنەڕەتی 1024)</string>
     <string name="preferred_home_screen">شاشەی دڵخوازی ماڵەوە</string>

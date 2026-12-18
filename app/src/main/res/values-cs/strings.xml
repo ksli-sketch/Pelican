@@ -4,7 +4,6 @@
     <string name="update_ytdl">Aktualizovat yt-dlp na novou verzi</string>
     <string name="directories">Složky</string>
     <string name="search_hint">Hledat nebo vložit URL adresu</string>
-    <string name="source_code">Zdrojový kód</string>
     <string name="remove_all">Odstranit vše</string>
     <string name="video_directory">Video složka</string>
     <string name="about">Informace</string>
@@ -127,7 +126,6 @@
     <string name="sponsorblock_nonmusic">Nehudební a nedůležité části</string>
     <string name="update_formats_background">Aktualizace formátů na pozadí</string>
     <string name="sponsorblock_sponsors">Sponzoři</string>
-    <string name="changelog">Seznam změn</string>
     <string name="select_sponsorblock_filtering">Vybrat filtrování SponsorBlock</string>
     <string name="sponsorblock_promos">Vlastní propagace</string>
     <string name="clear_temporary_files">Vymazat složku mezipaměti</string>
@@ -189,7 +187,6 @@
     <string name="format_id">Formát ID</string>
     <string name="move_temporary_files_summary">Přesune stahované soubory z mezipaměti do složky stažených souborů</string>
     <string name="subtitle_languages">Jazyk titulků</string>
-    <string name="help_translate">Pomoc s překladem</string>
     <string name="sort_by">Řazení</string>
     <string name="enable_mtime_summary">Nastavení hlavičky HTTP Last-Modified jako čas poslední změny</string>
     <string name="errored_downloads">Chybné stahování</string>
@@ -239,7 +236,6 @@
     <string name="download_queue">Stahovací fronta</string>
     <string name="please_wait">Počkejte prosím</string>
     <string name="error_restarting_download">Chyba při pokusu o restart stahování</string>
-    <string name="help_translate_summary">Přeložte tuto aplikaci do svého jazyka pomocí Weblate</string>
     <string name="remove_search_history">Odstranění historie vyhledávání</string>
     <string name="adjust_templates">Upravit šablony</string>
     <string name="confirm_terminate">Zastaví všechna stahování a vynutí si zavření aplikace</string>
@@ -278,7 +274,6 @@
     <string name="loading">Načítá se</string>
     <string name="download_now">Stáhnout nyní</string>
     <string name="update_formats_summary">Načíst formáty, jakmile se objeví karta pro stahování</string>
-    <string name="security">Bezpečnost</string>
     <string name="finished_download_notification_channel_name">Dokončené stahování</string>
     <string name="buffer_size_summary">Velikost mezipaměti pro stahování, např. 1024 nebo 16K (výchozí hodnota je 1024)</string>
     <string name="preferred_home_screen">Preferovaná domovská obrazovka</string>
@@ -592,7 +587,7 @@
         <item quantity="many">Každých %d minut</item>
         <item quantity="other">Každých %d minut</item>
     </plurals>
-    <string name="bgutils_info">Poskytovatel tokenu ověření původu (POT) pro yt-dlp.\nPokud je zapnutý, YTDLnis hostí HTTP server, který generuje POT a nainstaluje související plugin, který yt-dlp používá.</string>
+    <string name="bgutils_info">Poskytovatel tokenu ověření původu (POT) pro yt-dlp.\nPokud je zapnutý, Pelican hostí HTTP server, který generuje POT a nainstaluje související plugin, který yt-dlp používá.</string>
     <string name="bgutils_pot_generation_script">Generovací skript</string>
     <string name="bgutils_pot_generation_server">HTTP server</string>
     <string name="bgutils_pot_generation_script_summary">Každé volání yt-dlp přináší režijní náklady na spuštění nového procesu js runtime pro provedení skriptu. Tato metoda se nedoporučuje pro použití s vysokou mírou souběžnosti.</string>
@@ -605,7 +600,7 @@
     <string name="notset">Není nastaveno</string>
     <string name="external">Externí</string>
     <string name="exit">Ukončit</string>
-    <string name="packages_description">Balíčky jsou pomocné aplikace, které YTDLnis využívá k usnadnění práce s příkazy yt-dlp. Některé z nich jsou již jeho součástí, ale můžete si nainstalovat novější verze, které jsou zveřejňovány, aniž byste museli aktualizovat samotnou aplikaci. Instalované aplikace nahradí zapracovanou verzi, kterou aplikace používá.</string>
+    <string name="packages_description">Balíčky jsou pomocné aplikace, které Pelican využívá k usnadnění práce s příkazy yt-dlp. Některé z nich jsou již jeho součástí, ale můžete si nainstalovat novější verze, které jsou zveřejňovány, aniž byste museli aktualizovat samotnou aplikaci. Instalované aplikace nahradí zapracovanou verzi, kterou aplikace používá.</string>
     <string name="bgutils_pot_generation_script_info">Aby bylo možné používat poskytovatele POT BgUtils, musí aplikace stáhnout repozitář Brainicism/bgutil-ytdlp-pot-provider z GitHubu a zahájit instalaci. Dokončení tohoto procesu může chvíli trvat. Chcete pokračovat?</string>
     <string name="check_clipboard_home_summary">Automaticky rozpoznat URL adresy ve schránce na domovské obrazovce</string>
     <string name="check_clipboard_home">Zkontrolovat schránku na domovské obrazovce</string>
@@ -663,17 +658,14 @@
     <string name="download_anyway">Stáhnout i tak</string>
     <string name="write_ytdlp_terminal">Automaticky psát yt-dlp v terminálu</string>
     <string name="clear">Vymazat</string>
-    <string name="welcome_title">Vítejte v YTDLnis</string>
+    <string name="welcome_title">Vítejte v Pelican</string>
     <string name="welcome_subtitle">Stahujte videa a zvuk pomocí yt-dlp. Nejprve si nastavíme pár věcí.</string>
     <string name="welcome_get_started">Začínáme</string>
     <string name="welcome_restore_backup">Obnovit ze zálohy</string>
     <string name="welcome_restore_failed">Tuto zálohu se nepodařilo obnovit</string>
     <string name="welcome_restoring">Obnovování zálohy…</string>
-    <string name="welcome_guide_title">Přečtěte si příručku</string>
-    <string name="welcome_guide_summary">Příručka pokrývá vše o aplikaci, stahování, šablonách příkazů a řešení běžných problémů. Můžete ji otevřít kdykoli na webové stránce.</string>
-    <string name="welcome_open_guide">Otevřít příručku</string>
     <string name="welcome_permissions_title">Oprávnění</string>
-    <string name="welcome_permissions_summary">YTDLnis funguje nejlépe s těmito oprávněními. Později je můžete změnit v nastavení.</string>
+    <string name="welcome_permissions_summary">Pelican funguje nejlépe s těmito oprávněními. Později je můžete změnit v nastavení.</string>
     <string name="welcome_perm_storage">Přístup k úložišti</string>
     <string name="welcome_perm_storage_summary">Potřebný pro ukládání vašich stažených souborů do zařízení.</string>
     <string name="welcome_perm_notifications">Oznámení</string>
@@ -686,7 +678,7 @@
     <string name="welcome_allowed">Povoleno</string>
     <string name="welcome_required">Požadováno</string>
     <string name="welcome_updates_title">Aktualizace</string>
-    <string name="welcome_updates_summary">Vyberte, jak má YTDLnis zůstat aktuální.</string>
+    <string name="welcome_updates_summary">Vyberte, jak má Pelican zůstat aktuální.</string>
     <string name="welcome_next">Další</string>
     <string name="welcome_finish">Dokončit</string>
     <string name="lyrics">Texty písní</string>
@@ -736,7 +728,7 @@
     <string name="installer_system_unavailable">V tomto sestavení není dostupný. Vyberte Shizuku nebo instalační aplikaci níže</string>
     <string name="installer_shizuku_description">Instaluje na pozadí přes Shizuku</string>
     <string name="installer_shizuku_not_running">Shizuku není spuštěné. Nejprve ho spusťte</string>
-    <string name="allow_install_unknown_apps">Povolte YTDLnis instalovat aplikace a zkuste to znovu</string>
+    <string name="allow_install_unknown_apps">Povolte Pelican instalovat aplikace a zkuste to znovu</string>
     <string name="install_cancelled">Instalace byla zrušena</string>
     <string name="install_failed_code">Instalace selhala (kód %1$s)</string>
     <string name="install_failed_incompatible">Instalace selhala: nainstalovaná verze je podepsaná jiným klíčem. Nejprve ji odinstalujte</string>

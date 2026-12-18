@@ -44,7 +44,6 @@
     <string name="search_hint">Telusuri utawa Lebokake URL</string>
     <string name="link_you_copied">Link sing disalin</string>
     <string name="select_format">Pilih Format</string>
-    <string name="source_code">Kode sumber</string>
     <string name="export_from_clipboard">Ekspor menyang clipboard</string>
     <string name="end">Akhir</string>
     <string name="create_template">Nggawe Cithakan</string>
@@ -59,7 +58,6 @@
     <string name="preferred_download_type">Unduh Preferensi Jinis</string>
     <string name="ok">Oke</string>
     <string name="access_all_directories">Ngidini akses menyang kabeh direktori</string>
-    <string name="help_translate">Bantuan Terjemahan</string>
     <string name="enable_mtime_summary">Setel header HTTP Last Modified minangka wektu pungkasan sing diowahi</string>
     <string name="save_dir">Direktori Panyimpenan</string>
     <string name="remove_all">Resik i kabeh</string>
@@ -93,7 +91,6 @@
     <string name="please_wait">Mangga ngenteni</string>
     <string name="remove_results">resik i hasil</string>
     <string name="error_restarting_download">Kesalahan nalika nyoba miwiti download maneh</string>
-    <string name="help_translate_summary">Terjemahake aplikasi iki menyang basa sampeyan nggunakake Weblate</string>
     <string name="remove_search_history">Mbusak Riwayat Browsing</string>
     <string name="adjust_templates">Ngatur cithakan</string>
     <string name="confirm_terminate">Mungkasi kabeh undhuhan lan nutup aplikasi kanthi paksa</string>

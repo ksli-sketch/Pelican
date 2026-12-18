@@ -1,4 +1,4 @@
-<b>YTDLnis</b> is a free and open source audio/video downloader powered by yt-dlp. Download from more than 1000 websites, with a lot of features:
+<b>Pelican</b> is a free and open source audio/video downloader powered by yt-dlp. Download from more than 1000 websites, with a lot of features:
 
 <b>Downloading</b>
 

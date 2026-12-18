@@ -1,4 +1,4 @@
-changed folder structure to ytdlnis instead of ytdl
+changed folder structure to pelican instead of ytdl
 when downloads are finished, history fragment updates itself
 changed video duration of livestreams to LIVE
 Fixed update dialog showing when you dont have internet

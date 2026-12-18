@@ -15,7 +15,6 @@
     <string name="ytdl_update_hint">რჩევა განახლებების ჩამოტვირთვისას</string>
     <string name="update_ytdl">განაახლეთ yt-dlp ახალ ვერსიამდე</string>
     <string name="about">შესახებ</string>
-    <string name="source_code">საწყისი კოდი</string>
     <string name="search_hint">url-ის ძებნა და ჩასმა</string>
     <string name="failed_download">ფაილის ჩამოტვირთვა ვერ მოხერხდა</string>
     <string name="download_notification_channel_name">ფაილების ჩამოტვირთვა</string>

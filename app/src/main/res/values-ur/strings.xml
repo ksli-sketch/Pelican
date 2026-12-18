@@ -11,7 +11,6 @@
     <string name="updating">تحديث</string>
     <string name="update_ytdl">yt-dlp کو نئے ورژن پر اپ ڈیٹ کریں</string>
     <string name="about">متعلق</string>
-    <string name="source_code">سورس کوڈ</string>
     <string name="search_hint">URL تلاش یا داخل کریں</string>
     <string name="failed_download">فائل ڈاؤن لوڈ نہیں ہو سکی</string>
     <string name="download_notification_channel_name">فائل ڈاؤنلوڈس</string>

@@ -2,8 +2,6 @@
 # You can control the set of applied configuration files using the
 # proguardFiles setting in build.gradle.
 #
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
 
 # If your project uses WebView with JS, uncomment the following
 # and specify the fully qualified class name to the JavaScript interface
@@ -22,10 +20,10 @@
 -if @kotlinx.serialization.Serializable class **
 -keep class androidx.lifecycle.LiveData { *; }
 -keep class com.google.gson.** { *; }
--keep class com.deniscerri.ytdl.database.models.AudioPreferences
--keep class com.deniscerri.ytdl.database.models.VideoPreferences
--keep class com.deniscerri.ytdl.database.models.GithubRelease
--keep class com.deniscerri.ytdl.database.models.GithubReleaseAsset
+-keep class com.akumaki.pelican.database.models.AudioPreferences
+-keep class com.akumaki.pelican.database.models.VideoPreferences
+-keep class com.akumaki.pelican.database.models.GithubRelease
+-keep class com.akumaki.pelican.database.models.GithubReleaseAsset
 -keepclassmembers,allowobfuscation class * {
     @com.google.gson.annotations.SerializedName <fields>;
 }
@@ -78,7 +76,7 @@
 -keep,allowobfuscation,allowshrinking class com.google.gson.reflect.TypeToken
 -keep,allowobfuscation,allowshrinking class * extends com.google.gson.reflect.TypeToken
 
--keep class com.deniscerri.** { *; }
+-keep class com.akumaki.** { *; }
 -keep class org.apache.commons.compress.archivers.zip.** { *; }
 
 # Keep `Companion` object fields of serializable classes.

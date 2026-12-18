@@ -14,7 +14,6 @@
     <string name="updating">Uppfærir</string>
     <string name="update_ytdl">Nýjasta uppfærsla</string>
     <string name="about">Um</string>
-    <string name="source_code">Forritunar kóði</string>
     <string name="search_hint">Leita</string>
     <string name="failed_download">Niðurhal tókst ekki</string>
     <string name="download_notification_channel_name">Niðurhal skráa</string>

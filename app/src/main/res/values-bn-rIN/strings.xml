@@ -69,7 +69,6 @@
     <string name="add_template_first">আপনাকে কমপক্ষে একটি কমান্ড টেমপ্লেট তৈরি করতে হবে!</string>
     <string name="select_format">ফরম্যাট নির্বাচন করুন</string>
     <string name="new_cookie">নতুন কুকি</string>
-    <string name="source_code">সোর্স কোড</string>
     <string name="cookies">কুকি</string>
     <string name="export_from_clipboard">ক্লিপবোর্ডে রপ্তানি করুন</string>
     <string name="limit_rate">হার সীমাবদ্ধ করুন</string>
@@ -89,7 +88,6 @@
     <string name="update_app_summary">অ্যাপ খোলার সময় নতুন সংস্করণ ঘোষণা করুন। তথ্য অফিসিয়াল GitHub Repository থেকে নেওয়া হয়</string>
     <string name="url">URL</string>
     <string name="access_all_directories">সমস্ত ডিরেক্টরিতে অ্যাক্সেসের অনুমতি দিন</string>
-    <string name="help_translate">অনুবাদে সহায়তা করুন</string>
     <string name="sort_by">সাজানো</string>
     <string name="enable_mtime_summary">HTTP Last-Modified হেডারকে সর্বশেষ পরিবর্তনের সময় হিসেবে সেট করুন</string>
     <string name="link_copied_to_clipboard">ক্লিপবোর্ডে লিঙ্ক কপি করা হয়েছে</string>
@@ -131,7 +129,6 @@
     <string name="please_wait">অনুগ্রহপূর্বক অপেক্ষা করুন</string>
     <string name="remove_results">ফলাফল সাফ করুন</string>
     <string name="error_restarting_download">ডাউনলোড পুনরায় চালু করার সময় ত্রুটি</string>
-    <string name="help_translate_summary">Weblate ব্যবহার করে এই অ্যাপটি আপনার ভাষায় অনুবাদ করুন</string>
     <string name="remove_search_history">অনুসন্ধানের ইতিহাস পরিষ্কার করুন</string>
     <string name="adjust_templates">টেমপ্লেট সামঞ্জস্য করুন</string>
     <string name="confirm_terminate">সব ডাউনলোড বন্ধ করে অ্যাপটি জোরপূর্বক বন্ধ করে</string>
@@ -312,7 +309,6 @@
     <string name="remember_download_type_summary">বর্তমান আইটেমের জন্য সর্বশেষ খোলা ডাউনলোডের ধরন নির্বাচন করুন</string>
     <string name="user_agent_header">User-Agent হেডার</string>
     <string name="length">দৈর্ঘ্য</string>
-    <string name="security">নিরাপত্তা</string>
     <string name="license">লাইসেন্স</string>
     <string name="download_already_exists_summary">আপনি কি এখনও ডাউনলোড করতে চান?</string>
     <string name="schedule">সময়সূচি</string>
@@ -323,7 +319,6 @@
     <string name="buffer_size">বাফারের আকার</string>
     <string name="buffer_size_summary">ডাউনলোড বাফারের আকার, যেমন 1024 বা 16K (ডিফল্ট 1024)</string>
     <string name="preferred_audio_language">পছন্দের অডিও ভাষা</string>
-    <string name="changelog">পরিবর্তন তালিকা</string>
     <string name="source">উৎস</string>
     <string name="app">অ্যাপ</string>
     <string name="cut_unavailable_please_update_item">কাট ফিচার ব্যবহার করতে আপনাকে আইটেমের ডেটা আপডেট করতে হবে</string>
