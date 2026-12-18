@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="external_files" path="."/>
+    <!-- Downloads can also live on SD cards and USB drives (/storage/XXXX-XXXX). Only /storage is
+         mapped: the whole file system root would also cover the app's private data. -->
+    <root-path name="storage" path="storage/" />
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
