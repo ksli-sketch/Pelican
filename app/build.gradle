@@ -28,22 +28,18 @@ android {
     namespace 'com.deniscerri.ytdl'
     compileSdk = 36
 
-    try {
-        def propertiesFile = rootProject.file("keystore.properties")
-        if(propertiesFile.text != ""){
-            properties.load(new FileInputStream(propertiesFile))
-
-            properties.load(new FileInputStream(propertiesFile))
-            signingConfigs {
-                debug {
-                    storeFile file(properties["signingConfig.storeFile"])
-                    storePassword properties["signingConfig.storePassword"]
-                    keyAlias properties["signingConfig.keyAlias"]
-                    keyPassword properties["signingConfig.keyPassword"]
-                }
+    def propertiesFile = rootProject.file("keystore.properties")
+    if (propertiesFile.exists() && propertiesFile.text.trim() != "") {
+        propertiesFile.withInputStream { properties.load(it) }
+        signingConfigs {
+            debug {
+                storeFile file(properties["signingConfig.storeFile"])
+                storePassword properties["signingConfig.storePassword"]
+                keyAlias properties["signingConfig.keyAlias"]
+                keyPassword properties["signingConfig.keyPassword"]
             }
         }
-    }catch(IOException ignored){}
+    }
     defaultConfig {
         applicationId "com.deniscerri.ytdl"
         minSdk 24
@@ -51,6 +47,10 @@ android {
         versionCode versionMajor * 1000000 + versionMinor * 10000 + versionPatch * 100 + versionBuild
         versionName "${versionMajor}.${versionMinor}.${versionPatch}${versionExt}"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        // GitHub API releases feed the app checks for its own updates, e.g.
+        // ./gradlew assembleGithubRelease -PappReleasesUrl=https://api.github.com/repos/OWNER/REPO/releases
+        // Left empty, app update checks and their settings are turned off.
+        buildConfigField "String", "APP_RELEASES_URL", "\"${(project.findProperty("appReleasesUrl") ?: "").toString().trim()}\""
         archivesBaseName = "YTDLnis-$versionName"
         vectorDrawables {
             useSupportLibrary true

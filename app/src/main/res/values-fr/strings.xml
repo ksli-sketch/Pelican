@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="search">Rechercher</string>
     <string name="remove_all">Tout supprimer</string>
     <string name="remove_results">Effacer les résultats</string>
@@ -556,22 +556,22 @@
     <string name="observe_skipped_chip">%d ont été ignorés</string>
     <string name="observe_updating">Mise à jour en cours…</string>
     <string name="check_available_storage">Vérifier l\'espace de stockage disponible</string>
-    <plurals name="every_hours">
+    <plurals name="every_hours" tools:ignore="ImpliedQuantity">
         <item quantity="one">Toutes les heures</item>
         <item quantity="many">Toutes les %d heures</item>
         <item quantity="other">Toutes les %d heures</item>
     </plurals>
-    <plurals name="every_days">
+    <plurals name="every_days" tools:ignore="ImpliedQuantity">
         <item quantity="one">Tous les jours</item>
         <item quantity="many">Tous les %d jours</item>
         <item quantity="other">Tous les %d jours</item>
     </plurals>
-    <plurals name="every_weeks">
+    <plurals name="every_weeks" tools:ignore="ImpliedQuantity">
         <item quantity="one">Chaque semaine</item>
         <item quantity="many">Toutes les %d semaines</item>
         <item quantity="other">Toutes les %d semaines</item>
     </plurals>
-    <plurals name="every_months">
+    <plurals name="every_months" tools:ignore="ImpliedQuantity">
         <item quantity="one">Chaque mois</item>
         <item quantity="many">Tous les %d mois</item>
         <item quantity="other">Tous les %d mois</item>
@@ -582,7 +582,7 @@
     <string name="max_delay">Délai maximal (en secondes)</string>
     <string name="no_delay">Aucun délai défini</string>
     <string name="waiting_download_delay">Attente de téléchargement (%s secondes)…</string>
-    <plurals name="every_minutes">
+    <plurals name="every_minutes" tools:ignore="ImpliedQuantity">
         <item quantity="one">Chaque minute</item>
         <item quantity="many">Toutes les %d minutes</item>
         <item quantity="other">Toutes les %d minutes</item>

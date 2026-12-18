@@ -10,7 +10,6 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import com.deniscerri.ytdl.App
-import com.deniscerri.ytdl.BuildConfig
 import com.deniscerri.ytdl.R
 import com.deniscerri.ytdl.core.RuntimeManager
 import com.deniscerri.ytdl.core.packages.PackageBase
@@ -34,7 +33,7 @@ class UpdateCheckWorker(
         if (!sharedPreferences.getBoolean(PREF_ENABLED, true)) return Result.success()
         val types = sharedPreferences.getStringSet(PREF_TYPES, DEFAULT_TYPES)!!
 
-        if (types.contains("app") && BuildConfig.FLAVOR == "github") {
+        if (types.contains("app") && UpdateUtil.isAppUpdateSupported()) {
             val newRelease = updateUtil.tryGetNewVersion()
             if (newRelease.isSuccess) {
                 notificationUtil.showNewAppUpdate(newRelease.getOrNull()!!.tag_name)

@@ -111,12 +111,14 @@ class ResultViewModel(private val application: Application) : AndroidViewModel(a
         if (BuildConfig.FLAVOR != "github" || !sharedPreferences.getBoolean("update_app", false)) return
 
         viewModelScope.launch(Dispatchers.IO) {
-            val updateUtil = UpdateUtil(application)
-            val res = updateUtil.tryGetNewVersion()
-            if (res.isSuccess) {
-                onAppUpdateFound()
-                availableUpdates.update { list ->
-                    list.filterNot { it is AvailableUpdate.App } + AvailableUpdate.App(res.getOrNull()!!, updateUtil)
+            if (UpdateUtil.isAppUpdateSupported()) {
+                val updateUtil = UpdateUtil(application)
+                val res = updateUtil.tryGetNewVersion()
+                if (res.isSuccess) {
+                    onAppUpdateFound()
+                    availableUpdates.update { list ->
+                        list.filterNot { it is AvailableUpdate.App } + AvailableUpdate.App(res.getOrNull()!!, updateUtil)
+                    }
                 }
             }
 

@@ -1,5 +1,6 @@
 package com.deniscerri.ytdl.ui.welcome
 
+import com.deniscerri.ytdl.util.UpdateUtil
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -10,7 +11,6 @@ import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.preference.PreferenceManager
-import com.deniscerri.ytdl.BuildConfig
 import com.deniscerri.ytdl.R
 import com.deniscerri.ytdl.database.viewmodel.WelcomeViewModel
 import com.deniscerri.ytdl.ui.more.settings.updating.setUpChannels
@@ -34,8 +34,8 @@ class WelcomeUpdatesFragment : Fragment(R.layout.fragment_welcome_updates) {
         bindSwitch(appRow, R.drawable.ic_update_app, R.string.update_app, R.string.update_app_summary, viewModel.updateApp) {
             viewModel.updateApp = it
         }
-        // app updates are only offered by the GitHub build
-        appRow.isVisible = BuildConfig.FLAVOR == "github"
+        // app updates are only offered by the GitHub build, when it has a release feed
+        appRow.isVisible = UpdateUtil.isAppUpdateSupported()
         view.findViewById<View>(R.id.update_app_header).isVisible = appRow.isVisible
 
         bindSwitch(view.findViewById(R.id.update_ytdl), R.drawable.ic_update, R.string.auto_update_ytdlp, R.string.auto_update_ytdlp_summary, viewModel.autoUpdateYtdlp) {
@@ -86,8 +86,8 @@ class WelcomeUpdatesFragment : Fragment(R.layout.fragment_welcome_updates) {
     private fun setupBackgroundTypes(row: View) {
         var titles = resources.getStringArray(R.array.background_update_check_types)
         var values = resources.getStringArray(R.array.background_update_check_types_values)
-        // app updates are only offered by the GitHub build
-        if (BuildConfig.FLAVOR != "github") {
+        // app updates are only offered by the GitHub build, when it has a release feed
+        if (!UpdateUtil.isAppUpdateSupported()) {
             titles = titles.drop(1).toTypedArray()
             values = values.drop(1).toTypedArray()
         }

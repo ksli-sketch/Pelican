@@ -49,7 +49,14 @@ class YTDLRequest {
         val commandList: MutableList<String> = ArrayList()
         commandList.addAll(options.buildOptions())
         commandList.addAll(customCommandList)
+        // yt-dlp reads an argument that starts with "-" as an option, so a shared "url" like
+        // "--exec=..." would turn into one. Ending the options first keeps urls as urls.
+        if (urls.any { it.startsWith("-") }) commandList.add(END_OF_OPTIONS)
         commandList.addAll(urls)
         return commandList
+    }
+
+    companion object {
+        const val END_OF_OPTIONS = "--"
     }
 }

@@ -131,4 +131,11 @@ class MetadataTagTest {
         assertEquals("2024", pick(json, DownloadType.audio)["date"])
         assertEquals("2024-02-29", pick(json, DownloadType.video)["date"])
     }
+
+    @Test
+    fun generatedArgumentsNormalizeToTheOldHistoryForm() {
+        // the history duplicate check only works while setFieldArg writes the form normalizeForComparison knows
+        val generated = "--parse-metadata \"${MetadataTag.setFieldArg("title", "My Title")}\""
+        assertEquals("--parse-metadata \" My Title:title\"", MetadataTag.normalizeForComparison(generated))
+    }
 }

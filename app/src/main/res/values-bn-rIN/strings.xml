@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="shortcuts_desc">টেমপ্লেট তৈরি করতে সাধারণত ব্যবহৃত কমান্ড ব্যবহার করুন</string>
     <string name="save_thumb_summary">থাম্বনেইলটি ডাউনলোড ফোল্ডারে সংরক্ষণ করুন</string>
     <string name="delete_file_too">ডিভাইস থেকে ফাইলটি মুছুন</string>
@@ -559,23 +559,23 @@
     <string name="max_delay">সর্বাধিক বিলম্ব (সেকেন্ড)</string>
     <string name="no_delay">কোনও বিলম্ব নির্ধারিত নেই</string>
     <string name="waiting_download_delay">ডাউনলোড বিলম্বের জন্য অপেক্ষা করা হচ্ছে (%s সেকেন্ড)…</string>
-    <plurals name="every_minutes">
+    <plurals name="every_minutes" tools:ignore="ImpliedQuantity">
         <item quantity="one">প্রতি মিনিটে</item>
         <item quantity="other">প্রতি %d মিনিটে</item>
     </plurals>
-    <plurals name="every_hours">
+    <plurals name="every_hours" tools:ignore="ImpliedQuantity">
         <item quantity="one">প্রতি ঘণ্টায়</item>
         <item quantity="other">প্রতি %d ঘণ্টায়</item>
     </plurals>
-    <plurals name="every_days">
+    <plurals name="every_days" tools:ignore="ImpliedQuantity">
         <item quantity="one">প্রতিদিন</item>
         <item quantity="other">প্রতি %d দিনে</item>
     </plurals>
-    <plurals name="every_weeks">
+    <plurals name="every_weeks" tools:ignore="ImpliedQuantity">
         <item quantity="one">প্রতি সপ্তাহে</item>
         <item quantity="other">প্রতি %d সপ্তাহে</item>
     </plurals>
-    <plurals name="every_months">
+    <plurals name="every_months" tools:ignore="ImpliedQuantity">
         <item quantity="one">প্রতি মাসে</item>
         <item quantity="other">প্রতি %d মাসে</item>
     </plurals>

@@ -9,6 +9,7 @@ import com.deniscerri.ytdl.BuildConfig
 import com.deniscerri.ytdl.R
 import com.deniscerri.ytdl.core.RuntimeManager
 import com.deniscerri.ytdl.core.models.YTDLRequest
+import com.deniscerri.ytdl.core.packages.PackageBase
 import com.deniscerri.ytdl.core.packages.PackageBase.Companion.sharedClient
 import com.deniscerri.ytdl.database.models.GithubRelease
 import com.google.gson.Gson
@@ -36,6 +37,9 @@ class UpdateUtil(var context: Context) {
 
     @SuppressLint("UnspecifiedRegisterReceiverFlag")
     fun tryGetNewVersion() : Result<GithubRelease> {
+        if (!isAppUpdateSupported()) {
+            return Result.failure(Error(context.getString(R.string.you_are_in_latest_version)))
+        }
         try {
             val skippedVersions = sharedPreferences.getString("skip_updates", "")?.split(",")?.distinct()?.toMutableList() ?: mutableListOf()
             val res = fetchReleases()
@@ -211,9 +215,7 @@ class UpdateUtil(var context: Context) {
                             outputStream.write(buffer, 0, bytesRead)
                             bytesDownloaded += bytesRead
 
-                            // Calculate percentage
-                            val progress = ((bytesDownloaded * 100) / totalBytes)
-                            onProgress(progress)
+                            onProgress(PackageBase.downloadPercent(bytesDownloaded, totalBytes))
                         }
                     }
                 }
@@ -226,7 +228,15 @@ class UpdateUtil(var context: Context) {
     }
 
     companion object {
-        const val RELEASES_URL = "https://api.github.com/repos/deniscerri/ytdlnis/releases"
+        /** Releases feed set at build time (see app/build.gradle), empty when this build has none */
+        val RELEASES_URL: String = BuildConfig.APP_RELEASES_URL
+
+        /** App updates need the GitHub build and a release feed to check */
+        fun isAppUpdateSupported(): Boolean = isAppUpdateSupported(BuildConfig.FLAVOR, RELEASES_URL)
+
+        fun isAppUpdateSupported(flavor: String, releasesUrl: String): Boolean =
+            flavor == "github" && releasesUrl.startsWith("https://")
+
         const val APP_LAST_CHECK_KEY = "app_last_update_check"
         const val YTDLP_LAST_CHECK_KEY = "ytdlp_last_update_check"
         var updatingYTDL = false

@@ -180,7 +180,7 @@ class TerminalFragment : Fragment() {
                 }
                 R.id.filename_template -> {
                     UiUtil.showFilenameTemplateDialog(requireActivity(), "") { filenameSelected ->
-                        writeSpaced("\"$filenameSelected\" ")
+                        writeSpaced("${ShellQuote.quote(filenameSelected)} ")
                     }
                 }
                 R.id.folder -> {
@@ -371,7 +371,8 @@ class TerminalFragment : Fragment() {
                         delay(500)
                         withContext(Dispatchers.Main) {
                             val writeYTDLPTerminal = sharedPreferences.getBoolean("write_ytdlp_terminal", true)
-                            session.write("${if (writeYTDLPTerminal) "" else "yt-dlp"} \"$sessionShareURL\"")
+                            // already quoted by TerminalActivity
+                            session.write("${if (writeYTDLPTerminal) "" else "yt-dlp "}$sessionShareURL")
                         }
                     }
                 }
@@ -410,7 +411,9 @@ class TerminalFragment : Fragment() {
                             Intent.FLAG_GRANT_WRITE_URI_PERMISSION
                 )
             }
-            writeSpaced("\"${FileUtil.formatPath(result.data?.data.toString())}\" ")
+            result.data?.data?.let {
+                writeSpaced("${ShellQuote.quote(FileUtil.formatPath(it.toString()))} ")
+            }
         }
     }
 }

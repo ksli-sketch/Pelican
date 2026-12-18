@@ -1,5 +1,6 @@
 package com.deniscerri.ytdl.ui.more.settings.updating
 
+import com.deniscerri.ytdl.util.UpdateUtil
 import android.content.pm.PackageManager
 import androidx.preference.MultiSelectListPreference
 import androidx.preference.Preference
@@ -42,6 +43,7 @@ object UpdateSettingsModule : SettingModule {
             }
             "app_update_screen" -> {
                 pref.apply {
+                    isVisible = UpdateUtil.isAppUpdateSupported()
                     summary = "${BuildConfig.VERSION_NAME} (${File(context.applicationInfo.nativeLibraryDir).name}) (${BuildConfig.FLAVOR})"
                     setOnPreferenceClickListener {
                         host.requestNavigate(R.id.appUpdateSettingsFragment)
@@ -67,8 +69,8 @@ object UpdateSettingsModule : SettingModule {
             }
             UpdateCheckWorker.PREF_TYPES -> {
                 (pref as MultiSelectListPreference).apply {
-                    // app updates are only offered by the GitHub build
-                    if (BuildConfig.FLAVOR != "github") {
+                    // app updates are only offered by the GitHub build, when it has a release feed
+                    if (!UpdateUtil.isAppUpdateSupported()) {
                         entries = entries.drop(1).toTypedArray()
                         entryValues = entryValues.drop(1).toTypedArray()
                     }

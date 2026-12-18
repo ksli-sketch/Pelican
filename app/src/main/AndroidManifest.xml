@@ -520,38 +520,32 @@
         </activity-alias>
 
 
+        <!-- Only opened by the app itself: exported, any app could load any page in a
+             JavaScript-enabled WebView and have its cookies saved for yt-dlp -->
         <activity
             android:name=".ui.more.cookies.WebViewActivity"
             android:configChanges="locale"
-            android:exported="true"
+            android:exported="false"
             android:launchMode="standard"
-            android:windowSoftInputMode="adjustResize">
-            <intent-filter>
-                <action android:name="ytdlnis.WebViewActivity" />
+            android:windowSoftInputMode="adjustResize" />
 
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
-        <activity android:name=".ui.more.cookies.WebViewActivityIncognito" android:process=":incognito_process" />
+        <activity
+            android:name=".ui.more.cookies.WebViewActivityIncognito"
+            android:exported="false"
+            android:process=":incognito_process" />
 
         <activity
             android:name=".ui.more.settings.advanced.generateyoutubepotokens.webview.PoTokenWebViewLoginActivity"
             android:configChanges="locale"
-            android:exported="true"
+            android:exported="false"
             android:launchMode="standard"
-            android:windowSoftInputMode="adjustResize">
-            <intent-filter>
-                <action android:name="ytdlnis.PoTokenWebViewLoginActivity" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
+            android:windowSoftInputMode="adjustResize" />
 
-        <receiver android:name=".receiver.CancelDownloadNotificationReceiver" />
-        <receiver android:name=".receiver.CancelWorkReceiver" />
-        <receiver android:name=".receiver.PauseDownloadNotificationReceiver" />
-        <receiver android:name=".receiver.CancelScheduleAlarmReceiver" />
-        <receiver android:name=".receiver.ScheduleAlarmReceiver" />
+        <receiver android:name=".receiver.CancelDownloadNotificationReceiver" android:exported="false" />
+        <receiver android:name=".receiver.CancelWorkReceiver" android:exported="false" />
+        <receiver android:name=".receiver.PauseDownloadNotificationReceiver" android:exported="false" />
+        <receiver android:name=".receiver.CancelScheduleAlarmReceiver" android:exported="false" />
+        <receiver android:name=".receiver.ScheduleAlarmReceiver" android:exported="false" />
         <receiver android:name=".receiver.ObserveSourceAlarmReceiver" android:exported="false" />
         <receiver android:name=".receiver.ObserveBootReceiver" android:exported="true">
             <intent-filter>
@@ -560,18 +554,14 @@
             </intent-filter>
         </receiver>
 
+        <!-- Only started from the app's own "resume download" notification -->
         <activity
             android:name=".receiver.ResumeActivity"
             android:configChanges="smallestScreenSize|layoutDirection|locale|orientation|screenSize"
             android:excludeFromRecents="true"
-            android:exported="true"
+            android:exported="false"
             android:launchMode="singleInstance"
-            android:theme="@style/Theme.BottomSheet">
-            <intent-filter>
-                <action android:name="ytdlnis.ResumeActivity" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
+            android:theme="@style/Theme.BottomSheet" />
 
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
@@ -604,11 +594,11 @@
             android:name="androidx.work.impl.foreground.SystemForegroundService"
             android:foregroundServiceType="dataSync"/>
 
+        <!-- Only started by the app: exported, any app could start the local token server -->
         <service
             android:name=".services.BgUtilsPoTokenGeneratorService"
             android:foregroundServiceType="specialUse"
-            android:exported="true"
-            />
+            android:exported="false" />
 
         <service
             android:name=".services.TerminalSessionService"

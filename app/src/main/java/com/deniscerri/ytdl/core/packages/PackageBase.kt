@@ -91,6 +91,13 @@ abstract class PackageBase {
                 .build()
         }
 
+        /**
+         * Download progress in percent. A server can leave the size out (-1) or send 0,
+         * which used to divide by zero and fail the download.
+         */
+        fun downloadPercent(downloaded: Long, total: Long): Long =
+            if (total <= 0) 0 else (downloaded * 100 / total).coerceIn(0, 100)
+
         /** Part by part on the digit groups, so v1.10.0 > v1.9.9 and 2025-04-26 works. Blank/null is lowest. */
         fun compareVersions(a: String?, b: String?): Int {
             fun parts(v: String?) = v.orEmpty().split(Regex("\\D+")).mapNotNull { it.toLongOrNull() }
@@ -112,12 +119,8 @@ abstract class PackageBase {
         val bundledZip = File(context.applicationInfo.nativeLibraryDir, bundledZipName)
         initBundled(context, bundledZip, packageDir)
         if (apkPackage.isNotBlank()) {
-            //try init from package apk
-            try {
-                context.packageManager.getApplicationInfo(apkPackage, 0)
-            } catch(e: Exception) {
-                null
-            }?.apply {
+            //try init from package apk, only when it is signed by a trusted key
+            PluginSignatureVerifier.trustedApplicationInfo(context, apkPackage)?.apply {
                 val apkBundledZip = File(this.nativeLibraryDir, bundledZipName)
                 initBundled(context, apkBundledZip, getDownloadedDir(context), packageApkVersion = getDownloadedPackageAppVersion(context))
             }
@@ -192,12 +195,8 @@ abstract class PackageBase {
 
     fun getLocation(context: Context, baseDir: File): PackageLocation {
         //downloaded apk location
-        var packageBinDir: String? = null
-        if (apkPackage.isNotBlank()) {
-            try {
-                packageBinDir = context.packageManager.getApplicationInfo(apkPackage, 0).nativeLibraryDir
-            } catch (e: Exception) {}
-        }
+        // an untrusted package under the plugin's name is treated as not installed
+        val packageBinDir: String? = PluginSignatureVerifier.trustedApplicationInfo(context, apkPackage)?.nativeLibraryDir
         val downloadedBinDir = File(packageBinDir ?: "")
         val downloadedLDDir = getDownloadedDir(context)
         val downloadedExe = File(packageBinDir, "lib$executableName.so")
@@ -282,8 +281,7 @@ abstract class PackageBase {
 
                             outputStream.write(buffer, 0, bytesRead)
                             bytesDownloaded += bytesRead
-                            val progress = ((bytesDownloaded * 100) / totalBytes)
-                            onProgress(progress)
+                            onProgress(downloadPercent(bytesDownloaded, totalBytes))
                         }
                     }
                 }

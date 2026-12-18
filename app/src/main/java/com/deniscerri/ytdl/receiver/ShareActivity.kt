@@ -12,7 +12,6 @@ import android.graphics.drawable.ColorDrawable
 import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
-import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.WindowManager
@@ -157,7 +156,6 @@ class ShareActivity : BaseActivity() {
         })
 
         val action = intent.action
-        Log.e("aa", intent.toString())
         if (Intent.ACTION_SEND == action || Intent.ACTION_VIEW == action) {
             if (intent.getStringExtra(Intent.EXTRA_TEXT) == null && Intent.ACTION_SEND == action){
                 intent.setClass(this, MainActivity::class.java)
@@ -170,8 +168,12 @@ class ShareActivity : BaseActivity() {
 
             quickDownload = intent.getBooleanExtra("quick_download", sharedPreferences.getBoolean("quick_download", false) || sharedPreferences.getString("preferred_download_type", "video") == "command")
             val data = when(action){
-                Intent.ACTION_SEND -> intent.getStringExtra(Intent.EXTRA_TEXT)!!
-                else -> intent.dataString!!
+                Intent.ACTION_SEND -> intent.getStringExtra(Intent.EXTRA_TEXT)
+                else -> intent.dataString
+            }
+            if (data.isNullOrBlank()) {
+                finish()
+                return
             }
 
             val inputQuery = data.extractURL()
@@ -193,7 +195,8 @@ class ShareActivity : BaseActivity() {
                     result = existingResults.first()
                 }
 
-                val downloadType = DownloadType.valueOf(type ?: downloadViewModel.getDownloadType(url = result.url).toString())
+                // TYPE comes from other apps, an unknown value falls back to the usual type instead of crashing
+                val downloadType = DownloadType.fromName(type) ?: downloadViewModel.getDownloadType(url = result.url)
                 if (sharedPreferences.getBoolean("download_card", true) && !background){
 
                     downloadCardViewModel.setResultItem(result)

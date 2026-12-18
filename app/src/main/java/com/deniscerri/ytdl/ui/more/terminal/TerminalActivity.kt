@@ -5,7 +5,6 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
-import android.util.Log
 import android.view.inputmethod.InputMethodManager
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
@@ -44,21 +43,24 @@ class TerminalActivity : BaseActivity() {
     }
 
     private fun handleIntent(intent: Intent) {
-        val action = intent.action
-        val type = intent.type
-        Log.e(TAG, "$action $type")
         var text : String? = null
-        if (action == Intent.ACTION_SEND && type != null) {
-            Log.e(TAG, action)
-            text = if (intent.getStringExtra(Intent.EXTRA_TEXT) == null){
+        if (intent.action == Intent.ACTION_SEND && intent.type != null) {
+            // Any app can send this. The text is typed into a shell, so it is passed as one
+            // quoted word: a newline in it would otherwise run commands right away.
+            val sharedText = intent.getStringExtra(Intent.EXTRA_TEXT)
+            text = if (sharedText == null){
                 val uri = if (Build.VERSION.SDK_INT >= 33){
                     intent.getParcelableExtra(Intent.EXTRA_STREAM, Uri::class.java)
                 }else{
+                    @Suppress("DEPRECATION")
                     intent.getParcelableExtra(Intent.EXTRA_STREAM)
                 }
-                "-a \"${FileUtil.formatPath(uri?.path ?: "")}\""
+                uri?.path?.takeIf { it.isNotBlank() }?.let {
+                    // formatPath is meant for folders and ends the path with a slash
+                    "-a ${ShellQuote.quote(FileUtil.formatPath(it).removeSuffix("/"))}"
+                }
             }else{
-                intent.getStringExtra(Intent.EXTRA_TEXT)
+                ShellQuote.quote(sharedText).takeIf { sharedText.isNotBlank() }
             }
         }
         navHostFragment = supportFragmentManager.findFragmentById(R.id.frame_layout) as NavHostFragment
@@ -84,10 +86,6 @@ class TerminalActivity : BaseActivity() {
                 }
             }
         }
-    }
-
-    companion object {
-        private const val TAG = "TerminalActivity"
     }
 
     override fun onStart() {
