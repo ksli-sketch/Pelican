@@ -263,8 +263,8 @@ dependencies {
     implementation "io.noties.markwon:core:4.6.2"
     implementation("com.github.teamnewpipe:newpipeextractor:v0.27.1")
 
-    implementation("commons-io:commons-io:2.5")
-    implementation("org.apache.commons:commons-compress:1.12")
+    implementation("commons-io:commons-io:2.14.0")
+    implementation("org.apache.commons:commons-compress:1.26.0")
     implementation("androidx.core:core-splashscreen:1.2.0")
 
     implementation 'com.github.termux.termux-app:terminal-view:v0.118.3'

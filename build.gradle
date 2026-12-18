@@ -7,10 +7,10 @@ buildscript {
         // dependency versions
         espressoVer = '3.6.1'
         jacksonVer = '2.9.8'
-        // supports java 1.6
-        commonsIoVer = '2.5'
-        // supports java 1.6
-        commonsCompressVer = '1.12'
+        // lowest releases without known vulnerabilities (CVE-2021-29425, CVE-2024-47554)
+        commonsIoVer = '2.14.0'
+        // lowest release without known vulnerabilities (CVE-2018-11771 ... CVE-2024-26308)
+        commonsCompressVer = '1.26.0'
         youtubedlAndroidVer = "ed652962e5"
         youtubedlAndroidVerNoPyCrypto   = "97bee6c0e8"
         youtubedlAndroidVerMine         = "8831745ea3"
